@@ -1,0 +1,31 @@
+campaign_id,campaign_name,product_id,warehouse,discount_pct,start_date,end_date,units_sold,campaign_sales,roi,campaign_result,status
+CMP-001,Espresso Double Shot 4pk - 10% Off,PROD-012,Midwest DC,10,2026-04-03,2026-04-17,8,72.53,3.49,Exceeded Target,Completed
+CMP-002,Artisan Dark Roast Beans - 25% Off,PROD-003,South DC,25,2026-08-08,2026-08-22,25,279.78,3.86,Exceeded Target,Completed
+CMP-003,Sour Cream All Natural 16oz - 15% Off,PROD-054,West Coast DC,15,2026-07-01,2026-07-15,8,44.32,3.18,On Target,Completed
+CMP-004,Mixed Berry Fruit Strips 10ct - 15% Off,PROD-039,West Coast DC,15,2026-07-01,2026-07-15,12,107.23,4.15,Exceeded Target,Completed
+CMP-005,Wasabi Soy Rice Crackers - 25% Off,PROD-038,South DC,25,2026-05-13,2026-05-27,10,52.15,3.41,Exceeded Target,Completed
+CMP-006,Kettle Sea Salt Chips 8oz - 25% Off,PROD-021,Northeast DC,25,2026-05-07,2026-05-21,16,98.32,4.02,Exceeded Target,Completed
+CMP-007,Coconut Water Pure 1L - 25% Off,PROD-013,South DC,25,2026-03-04,2026-03-18,9,60.11,3.52,Exceeded Target,Completed
+CMP-008,Matcha Green Tea Latte 4pk - 20% Off,PROD-007,Midwest DC,20,2026-04-01,2026-04-15,8,88.47,3.82,Exceeded Target,Completed
+CMP-009,Tonic Water Botanical 6pk - 10% Off,PROD-020,Pacific NW DC,10,2026-06-01,2026-06-15,9,39.07,3.59,Exceeded Target,Completed
+CMP-010,Roasted Salted Almonds 10oz - 10% Off,PROD-023,South DC,10,2026-10-08,2026-10-22,8,29.13,4.04,Exceeded Target,Completed
+CMP-011,Trail Mix Cranberry Cashew - 15% Off,PROD-029,West Coast DC,15,2026-01-09,2026-01-23,2,6.63,4.20,Exceeded Target,Completed
+CMP-012,Mountain Spring Water 24pk - 10% Off,PROD-009,West Coast DC,10,2026-03-02,2026-03-16,11,50.89,3.57,Exceeded Target,Completed
+CMP-013,Vanilla Oat Creamer 32oz - 10% Off,PROD-010,Pacific NW DC,10,2026-04-07,2026-04-21,8,57.92,4.19,Exceeded Target,Completed
+CMP-014,Blood Orange Soda 8pk - 10% Off,PROD-017,Midwest DC,10,2026-10-04,2026-10-18,14,148.06,3.69,Exceeded Target,Completed
+CMP-015,Peach White Tea 6pk - 10% Off,PROD-018,South DC,10,2026-10-02,2026-10-16,4,27.16,3.97,Exceeded Target,Completed
+CMP-016,Valencian Orange Juice 52oz - 25% Off,PROD-006,Northeast DC,25,2026-10-10,2026-10-24,19,231.22,3.40,Exceeded Target,Completed
+CMP-017,Decaf Medium Roast Pods 12ct - 20% Off,PROD-016,Northeast DC,20,2026-05-04,2026-05-18,14,214.26,3.50,Exceeded Target,Completed
+CMP-018,Classic Guacamole Tub 8oz - 20% Off,PROD-036,Northeast DC,20,2026-04-05,2026-04-19,10,64.30,4.31,Exceeded Target,Completed
+CMP-019,Sliced Provolone Deli Pack - 25% Off,PROD-055,Pacific NW DC,25,2026-12-03,2026-12-17,14,60.38,3.02,On Target,Active
+CMP-020,Tart Cherry Nectar 32oz - 20% Off,PROD-014,West Coast DC,20,2026-12-08,2026-12-22,3,37.47,3.62,Exceeded Target,Active
+CMP-021,Spicy Jalapeno Kettle Chips - 20% Off,PROD-026,Northeast DC,20,2026-12-02,2026-12-16,6,28.44,4.03,Exceeded Target,Active
+CMP-022,Dark Chocolate Pretzel Bites - 10% Off,PROD-025,Pacific NW DC,10,2026-12-08,2026-12-22,5,39.15,3.75,Exceeded Target,Active
+CMP-023,Aged Cheddar Cheese Crisps - 10% Off,PROD-032,Midwest DC,10,2026-12-02,2026-12-16,9,74.16,4.18,Exceeded Target,Active
+CMP-024,Cultured Sea Salt Butter 8oz - 15% Off,PROD-044,West Coast DC,15,2026-12-05,2026-12-19,20,151.54,3.35,On Target,Active
+CMP-025,Electrolyte Berry Hydration 6pk - 15% Off,PROD-008,South DC,15,2026-12-20,2026-12-30,0,0.00,0.00,Pending,Scheduled
+CMP-026,Plant-Based Oat Yogurt 24oz - 10% Off,PROD-058,South DC,10,2026-12-19,2026-12-29,0,0.00,0.00,Pending,Scheduled
+CMP-027,Ginger Root Kombucha 16oz - 20% Off,PROD-005,Pacific NW DC,20,2026-12-20,2026-12-30,0,0.00,0.00,Pending,Scheduled
+CMP-028,Hibiscus Iced Tea 12pk - 15% Off,PROD-011,Northeast DC,15,2026-12-21,2026-12-31,0,0.00,0.00,Pending,Scheduled
+CMP-029,Probiotic Kefir Strawberry 32oz - 20% Off,PROD-048,South DC,20,2026-12-27,2027-01-10,0,0.00,0.00,Pending,Draft
+CMP-030,Gouda Aged Cheese Slices 7oz - 10% Off,PROD-060,Pacific NW DC,10,2026-12-27,2027-01-10,0,0.00,0.00,Pending,Draft

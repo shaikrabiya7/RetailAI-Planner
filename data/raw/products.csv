@@ -1,0 +1,101 @@
+product_id,name,category,price,cost_price,profit_margin
+PROD-001,Sparkling Citrus 12pk,Beverages,11.49,6.85,40.38
+PROD-002,Cold Brew Coffee 6pk,Beverages,6.49,3.87,40.37
+PROD-003,Artisan Dark Roast Beans,Beverages,12.49,7.71,38.27
+PROD-004,Unsweetened Almond Milk 64oz,Beverages,2.49,1.67,32.93
+PROD-005,Ginger Root Kombucha 16oz,Beverages,9.49,5.90,37.83
+PROD-006,Valencian Orange Juice 52oz,Beverages,12.99,8.69,33.10
+PROD-007,Matcha Green Tea Latte 4pk,Beverages,11.49,6.82,40.64
+PROD-008,Electrolyte Berry Hydration 6pk,Beverages,4.99,3.26,34.67
+PROD-009,Mountain Spring Water 24pk,Beverages,4.99,3.42,31.46
+PROD-010,Vanilla Oat Creamer 32oz,Beverages,7.99,4.64,41.93
+PROD-011,Hibiscus Iced Tea 12pk,Beverages,11.49,6.87,40.21
+PROD-012,Espresso Double Shot 4pk,Beverages,10.99,7.57,31.12
+PROD-013,Coconut Water Pure 1L,Beverages,6.99,4.33,38.05
+PROD-014,Tart Cherry Nectar 32oz,Beverages,12.49,7.59,39.23
+PROD-015,Organic Lemonade 64oz,Beverages,13.49,7.83,41.96
+PROD-016,Decaf Medium Roast Pods 12ct,Beverages,15.99,10.57,33.90
+PROD-017,Blood Orange Soda 8pk,Beverages,11.99,8.12,32.28
+PROD-018,Peach White Tea 6pk,Beverages,7.99,4.81,39.80
+PROD-019,Protein Cold Shake Chocolate 4pk,Beverages,12.49,7.68,38.51
+PROD-020,Tonic Water Botanical 6pk,Beverages,4.49,3.04,32.29
+PROD-021,Kettle Sea Salt Chips 8oz,Snacks,6.49,3.66,43.61
+PROD-022,Blue Corn Tortilla Chips 12oz,Snacks,10.49,6.59,37.18
+PROD-023,Roasted Salted Almonds 10oz,Snacks,3.99,2.41,39.60
+PROD-024,White Cheddar Popcorn 6oz,Snacks,3.99,2.51,37.09
+PROD-025,Dark Chocolate Pretzel Bites,Snacks,7.99,5.11,36.05
+PROD-026,Spicy Jalapeno Kettle Chips,Snacks,4.99,2.77,44.49
+PROD-027,Honey Mustard Pretzel Twists,Snacks,6.99,4.26,39.06
+PROD-028,Everything Bagel Pita Chips,Snacks,11.49,6.76,41.17
+PROD-029,Trail Mix Cranberry Cashew,Snacks,3.49,1.88,46.13
+PROD-030,Garlic Hummus Dip 10oz,Snacks,4.49,2.47,44.99
+PROD-031,Sweet Potato Crinkle Chips,Snacks,6.49,3.93,39.45
+PROD-032,Aged Cheddar Cheese Crisps,Snacks,8.99,5.27,41.38
+PROD-033,Roasted Chickpea Crunch BBQ,Snacks,11.49,6.49,43.52
+PROD-034,Salted Caramel Rice Cakes,Snacks,3.99,2.20,44.86
+PROD-035,Chili Lime Plantain Chips,Snacks,5.99,3.59,40.07
+PROD-036,Classic Guacamole Tub 8oz,Snacks,6.99,3.66,47.64
+PROD-037,Peanut Butter Filled Pretzels,Snacks,9.49,5.11,46.15
+PROD-038,Wasabi Soy Rice Crackers,Snacks,5.49,3.51,36.07
+PROD-039,Mixed Berry Fruit Strips 10ct,Snacks,9.49,5.47,42.36
+PROD-040,Smokehouse Beef Jerky 3oz,Snacks,7.49,3.97,47.00
+PROD-041,Organic Whole Milk 1G,Dairy & Chilled,12.99,9.24,28.87
+PROD-042,Greek Yogurt Vanilla 32oz,Dairy & Chilled,5.49,4.01,26.96
+PROD-043,Pasture Raised Eggs 12ct,Dairy & Chilled,8.49,5.29,37.69
+PROD-044,Cultured Sea Salt Butter 8oz,Dairy & Chilled,8.49,6.15,27.56
+PROD-045,Aged Sharp Cheddar Block 8oz,Dairy & Chilled,7.49,5.30,29.24
+PROD-046,Fresh Mozzarella Ball 8oz,Dairy & Chilled,12.99,8.11,37.57
+PROD-047,2% Reduced Fat Milk Half-Gallon,Dairy & Chilled,12.49,8.17,34.59
+PROD-048,Probiotic Kefir Strawberry 32oz,Dairy & Chilled,7.99,5.49,31.29
+PROD-049,Whipped Cream Cheese Tub 8oz,Dairy & Chilled,8.49,6.03,28.98
+PROD-050,Crumbled Feta Cheese 6oz,Dairy & Chilled,3.49,2.34,32.95
+PROD-051,Shredded Mexican Blend 8oz,Dairy & Chilled,5.49,4.06,26.05
+PROD-052,Organic Half & Half 32oz,Dairy & Chilled,10.49,7.47,28.79
+PROD-053,Plain Skyr Icelandic Yogurt 24oz,Dairy & Chilled,12.99,9.50,26.87
+PROD-054,Sour Cream All Natural 16oz,Dairy & Chilled,5.99,4.28,28.55
+PROD-055,Sliced Provolone Deli Pack,Dairy & Chilled,4.99,3.55,28.86
+PROD-056,Cottage Cheese Small Curd 16oz,Dairy & Chilled,7.99,5.73,28.29
+PROD-057,Parmesan Reggiano Wedge 5oz,Dairy & Chilled,4.99,3.48,30.26
+PROD-058,Plant-Based Oat Yogurt 24oz,Dairy & Chilled,7.49,4.94,34.05
+PROD-059,Heavy Whipping Cream 16oz,Dairy & Chilled,13.49,9.88,26.76
+PROD-060,Gouda Aged Cheese Slices 7oz,Dairy & Chilled,10.49,7.45,28.98
+PROD-061,Artisan Sourdough Loaf,Bakery,5.99,3.70,38.23
+PROD-062,Multigrain Seeded Boule,Bakery,5.99,3.59,40.07
+PROD-063,Butter Croissants 4ct,Bakery,14.99,7.66,48.90
+PROD-064,Cinnamon Raisin Bagels 6ct,Bakery,13.49,8.52,36.84
+PROD-065,Brioche Hamburger Buns 6ct,Bakery,14.49,7.03,51.48
+PROD-066,French Baguette Crispy,Bakery,14.49,8.89,38.65
+PROD-067,Blueberry Muffins Bakery 4ct,Bakery,8.49,4.26,49.82
+PROD-068,Everything Sourdough Bagels 6ct,Bakery,13.49,7.82,42.03
+PROD-069,Rosemary Olive Oil Focaccia,Bakery,14.99,7.37,50.83
+PROD-070,Chocolate Chip Cookies 12ct,Bakery,12.99,7.43,42.80
+PROD-071,Whole Wheat Sandwich Loaf,Bakery,14.99,9.22,38.49
+PROD-072,Cinnamon Swirl Coffee Cake,Bakery,6.49,3.55,45.30
+PROD-073,Rustic Ciabatta Rolls 6ct,Bakery,9.99,6.30,36.94
+PROD-074,Lemon Poppyseed Loaf Cake,Bakery,10.49,6.62,36.89
+PROD-075,Pita Pocket Bread 6ct,Bakery,9.49,5.97,37.09
+PROD-076,Gluten-Free Multiseed Bread,Bakery,3.49,2.01,42.41
+PROD-077,Apple Turnover Pastries 4ct,Bakery,14.49,7.93,45.27
+PROD-078,Garlic Naan Flatbread 4ct,Bakery,3.49,2.00,42.69
+PROD-079,Oatmeal Walnut Cookies 10ct,Bakery,9.99,4.90,50.95
+PROD-080,English Muffins Original 6ct,Bakery,5.99,3.60,39.90
+PROD-081,Organic Marinara Sauce 24oz,Pantry,9.99,6.50,34.93
+PROD-082,Bronze-Cut Spaghetti 16oz,Pantry,20.49,14.52,29.14
+PROD-083,Extra Virgin Olive Oil 500ml,Pantry,14.49,10.15,29.95
+PROD-084,Fire-Roasted Salsa Medium 16oz,Pantry,6.99,4.84,30.76
+PROD-085,Jasmine White Rice 2lb,Pantry,8.49,5.06,40.40
+PROD-086,Rolled Old-Fashioned Oats 32oz,Pantry,9.49,6.20,34.67
+PROD-087,Creamy Peanut Butter Natural 16oz,Pantry,12.99,8.19,36.95
+PROD-088,Wildflower Raw Honey 12oz,Pantry,21.49,13.39,37.69
+PROD-089,San Marzano Crushed Tomatoes 28oz,Pantry,13.49,7.93,41.22
+PROD-090,Organic Black Beans 15oz,Pantry,4.49,2.67,40.53
+PROD-091,Low-Sodium Chicken Broth 32oz,Pantry,16.49,11.12,32.57
+PROD-092,Quinoa Tri-Color Grain 16oz,Pantry,14.99,10.25,31.62
+PROD-093,Maple Syrup Grade A 12oz,Pantry,14.99,9.66,35.56
+PROD-094,Almond Flour Blanched 16oz,Pantry,7.49,5.23,30.17
+PROD-095,Balsamic Vinegar Modena 250ml,Pantry,10.99,7.74,29.57
+PROD-096,Chunk Light Tuna in Water 4pk,Pantry,8.49,5.32,37.34
+PROD-097,Coconut Milk Unsweetened 13.5oz,Pantry,7.99,5.10,36.17
+PROD-098,Spicy Chili Crisp Jar 7oz,Pantry,10.49,7.30,30.41
+PROD-099,Penne Rigate Whole Wheat 16oz,Pantry,20.49,13.09,36.12
+PROD-100,Granola Honey Almond Cluster 12oz,Pantry,18.49,12.09,34.61

@@ -1,0 +1,177 @@
+{
+  "model_type": "Mixed-Integer Linear Programming (SciPy HiGHS)",
+  "category_elasticities": {
+    "Bakery": 1.398,
+    "Beverages": 1.829,
+    "Dairy & Chilled": 1.639,
+    "Pantry": 1.4,
+    "Snacks": 1.929
+  },
+  "cleaning_report": {
+    "products_loaded": 100,
+    "inventory_records": 100,
+    "transactions_analyzed": 10000,
+    "campaigns_analyzed": 24,
+    "candidate_sku_tier_pairs": 500,
+    "discount_tiers": [
+      0,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  "evaluation_comparison": {
+    "no_promo_profit": 11167.77,
+    "no_promo_revenue": 29962.06,
+    "greedy_20pct_profit": 10042.52,
+    "greedy_20pct_revenue": 30356.94,
+    "greedy_budget_spent": 2026.22,
+    "greedy_stockout_violations": 6,
+    "greedy_margin_violations": 14,
+    "milp_optimal_profit": 10769.43,
+    "milp_optimal_revenue": 30390.82,
+    "milp_budget_spent": 988.3,
+    "milp_stockout_violations": 0,
+    "milp_margin_violations": 0
+  },
+  "budget_sensitivity": [
+    {
+      "budget": 400.0,
+      "selected_count": 15,
+      "budget_used": 399.93,
+      "profit_lift": -132.12,
+      "revenue_lift": 245.79,
+      "portfolio_margin_pct": 36.53
+    },
+    {
+      "budget": 800.0,
+      "selected_count": 15,
+      "budget_used": 799.75,
+      "profit_lift": -307.67,
+      "revenue_lift": 402.76,
+      "portfolio_margin_pct": 35.77
+    },
+    {
+      "budget": 1200.0,
+      "selected_count": 15,
+      "budget_used": 988.3,
+      "profit_lift": -398.34,
+      "revenue_lift": 428.76,
+      "portfolio_margin_pct": 35.44
+    },
+    {
+      "budget": 1800.0,
+      "selected_count": 15,
+      "budget_used": 988.3,
+      "profit_lift": -398.34,
+      "revenue_lift": 428.76,
+      "portfolio_margin_pct": 35.44
+    },
+    {
+      "budget": 2400.0,
+      "selected_count": 15,
+      "budget_used": 988.3,
+      "profit_lift": -398.34,
+      "revenue_lift": 428.76,
+      "portfolio_margin_pct": 35.44
+    }
+  ],
+  "default_summary": {
+    "selected_campaigns_count": 15,
+    "budget_used": 988.3,
+    "budget_utilization_pct": 82.4,
+    "baseline_revenue": 29962.06,
+    "optimized_revenue": 30390.82,
+    "revenue_lift": 428.76,
+    "revenue_lift_pct": 1.43,
+    "baseline_profit": 11167.77,
+    "optimized_profit": 10769.43,
+    "profit_lift": -398.34,
+    "profit_lift_pct": -3.57,
+    "portfolio_margin_pct": 35.44
+  },
+  "top_selected_campaigns": [
+    {
+      "product_id": "PROD-001",
+      "name": "Sparkling Citrus 12pk",
+      "category": "Beverages",
+      "warehouse": "Northeast DC",
+      "discount_pct": 10,
+      "price": 11.49,
+      "promo_price": 10.34,
+      "baseline_units": 44.6,
+      "projected_units": 52.76,
+      "stock_level": 56,
+      "promo_cost": 60.67,
+      "projected_revenue": 545.54,
+      "projected_profit": 184.13,
+      "gross_margin_pct": 33.75
+    },
+    {
+      "product_id": "PROD-015",
+      "name": "Organic Lemonade 64oz",
+      "category": "Beverages",
+      "warehouse": "Pacific NW DC",
+      "discount_pct": 15,
+      "price": 13.49,
+      "promo_price": 11.47,
+      "baseline_units": 34.2,
+      "projected_units": 43.58,
+      "stock_level": 46,
+      "promo_cost": 88.03,
+      "projected_revenue": 499.86,
+      "projected_profit": 158.63,
+      "gross_margin_pct": 31.73
+    },
+    {
+      "product_id": "PROD-028",
+      "name": "Everything Bagel Pita Chips",
+      "category": "Snacks",
+      "warehouse": "South DC",
+      "discount_pct": 15,
+      "price": 11.49,
+      "promo_price": 9.77,
+      "baseline_units": 39.8,
+      "projected_units": 51.32,
+      "stock_level": 99,
+      "promo_cost": 88.27,
+      "projected_revenue": 501.4,
+      "projected_profit": 154.47,
+      "gross_margin_pct": 30.81
+    },
+    {
+      "product_id": "PROD-046",
+      "name": "Fresh Mozzarella Ball 8oz",
+      "category": "Dairy & Chilled",
+      "warehouse": "Northeast DC",
+      "discount_pct": 10,
+      "price": 12.99,
+      "promo_price": 11.69,
+      "baseline_units": 34.9,
+      "projected_units": 40.62,
+      "stock_level": 100,
+      "promo_cost": 52.81,
+      "projected_revenue": 474.85,
+      "projected_profit": 145.42,
+      "gross_margin_pct": 30.62
+    },
+    {
+      "product_id": "PROD-014",
+      "name": "Tart Cherry Nectar 32oz",
+      "category": "Beverages",
+      "warehouse": "West Coast DC",
+      "discount_pct": 15,
+      "price": 12.49,
+      "promo_price": 10.62,
+      "baseline_units": 34.8,
+      "projected_units": 44.35,
+      "stock_level": 61,
+      "promo_cost": 82.93,
+      "projected_revenue": 471.0,
+      "projected_profit": 134.38,
+      "gross_margin_pct": 28.53
+    }
+  ],
+  "model_file": "C:\\Users\\DELL\\Desktop\\tcs-ai-hack\\RetailAI-Planner\\ai-engine\\models\\promo_optimizer_lp.joblib"
+}

@@ -1,0 +1,110 @@
+{
+  "model_type": "KMeans++",
+  "best_k": 3,
+  "evaluation": {
+    "k": 3,
+    "inertia": 2908.86,
+    "silhouette_score": 0.2974,
+    "davies_bouldin_index": 1.4281,
+    "calinski_harabasz_index": 358.36
+  },
+  "k_evaluations": [
+    {
+      "k": 2,
+      "inertia": 3550.07,
+      "silhouette_score": 0.2844,
+      "davies_bouldin_index": 1.2328,
+      "calinski_harabasz_index": 407.61
+    },
+    {
+      "k": 3,
+      "inertia": 2908.86,
+      "silhouette_score": 0.2974,
+      "davies_bouldin_index": 1.4281,
+      "calinski_harabasz_index": 358.36
+    },
+    {
+      "k": 4,
+      "inertia": 2428.13,
+      "silhouette_score": 0.247,
+      "davies_bouldin_index": 1.3273,
+      "calinski_harabasz_index": 351.65
+    },
+    {
+      "k": 5,
+      "inertia": 2013.13,
+      "silhouette_score": 0.2681,
+      "davies_bouldin_index": 1.1478,
+      "calinski_harabasz_index": 369.07
+    },
+    {
+      "k": 6,
+      "inertia": 1804.03,
+      "silhouette_score": 0.242,
+      "davies_bouldin_index": 1.1758,
+      "calinski_harabasz_index": 352.19
+    }
+  ],
+  "cleaning_report": {
+    "raw_customers": 1000,
+    "cleaned_customers": 1000,
+    "raw_transactions": 10000,
+    "cleaned_transactions": 10000,
+    "outliers_winsorized": 40,
+    "features": [
+      "age",
+      "spending",
+      "purchase_frequency",
+      "avg_order_value",
+      "recency_days"
+    ]
+  },
+  "cluster_profiles": [
+    {
+      "cluster_id": 2,
+      "segment_name": "High-Value Loyalists",
+      "recommended_mechanic": "Loyalty Points 2x",
+      "elasticity_label": "Low (0.8)",
+      "tone": "emerald",
+      "customer_count": 195,
+      "share_pct": 19.5,
+      "avg_age": 41.6,
+      "avg_spending": 2657.19,
+      "avg_frequency": 36.4,
+      "avg_order_value": 18.19,
+      "avg_recency_days": 16.5,
+      "top_category": "Dairy & Chilled"
+    },
+    {
+      "cluster_id": 0,
+      "segment_name": "Deal-Seeking Families",
+      "recommended_mechanic": "Multi-Buy Bundles",
+      "elasticity_label": "High (2.1)",
+      "tone": "indigo",
+      "customer_count": 637,
+      "share_pct": 63.7,
+      "avg_age": 40.8,
+      "avg_spending": 818.62,
+      "avg_frequency": 15.2,
+      "avg_order_value": 16.7,
+      "avg_recency_days": 28.5,
+      "top_category": "Beverages"
+    },
+    {
+      "cluster_id": 1,
+      "segment_name": "Occasional / Churn-Risk",
+      "recommended_mechanic": "20% Win-Back Coupon",
+      "elasticity_label": "Very High (2.5)",
+      "tone": "amber",
+      "customer_count": 168,
+      "share_pct": 16.8,
+      "avg_age": 42.8,
+      "avg_spending": 340.8,
+      "avg_frequency": 7.3,
+      "avg_order_value": 24.03,
+      "avg_recency_days": 120.0,
+      "top_category": "Beverages"
+    }
+  ],
+  "model_path": "C:\\Users\\DELL\\Desktop\\tcs-ai-hack\\RetailAI-Planner\\ai-engine\\models\\customer_segmentation_kmeans.joblib"
+}

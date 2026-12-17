@@ -1,0 +1,182 @@
+{
+  "model_type": "Rule-Based Inventory Analysis Engine",
+  "thresholds": {
+    "lead_time_days": 7.0,
+    "safety_buffer_days": 10.0,
+    "overstock_days": 45.0,
+    "target_cover_days": 21.0,
+    "low_cover_ratio": 1.25,
+    "overstock_ratio": 2.2
+  },
+  "cleaning_report": {
+    "inventory_records": 100,
+    "products_matched": 100,
+    "transactions_analyzed": 10000,
+    "regional_rows_analyzed": 3960,
+    "active_or_scheduled_campaigns": 10
+  },
+  "evaluation": {
+    "evaluated_skus": 100,
+    "dc_label_alignment_accuracy_pct": 100.0,
+    "macro_f1": 1.0,
+    "per_class": {
+      "Ready": {
+        "support": 68,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "Low Cover": {
+        "support": 20,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "At Risk": {
+        "support": 12,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    }
+  },
+  "portfolio_summary": {
+    "total_skus": 100,
+    "total_stock_units": 7171,
+    "total_inventory_value": 43590.7,
+    "avg_days_of_cover": 62.1,
+    "promo_eligible_skus": 100,
+    "total_recommended_reorder_units": 45,
+    "total_estimated_restock_cost": 258.19,
+    "risk_counts": {
+      "Optimal": 36,
+      "Overstock": 32,
+      "Low Cover": 20,
+      "At Risk": 12
+    },
+    "action_counts": {
+      "Promo Ready": 36,
+      "Run Clearance / Bundle Promo": 32,
+      "Schedule Reorder": 20,
+      "Urgent Replenishment": 12
+    }
+  },
+  "sample_critical_skus": [
+    {
+      "inventory_id": "INV-004",
+      "product_id": "PROD-004",
+      "name": "Unsweetened Almond Milk 64oz",
+      "category": "Beverages",
+      "warehouse": "West Coast DC",
+      "stock_level": 16,
+      "reorder_point": 40,
+      "avg_daily_demand": 1.21,
+      "active_promo_discount": 0.0,
+      "cost_price": 1.67,
+      "inventory_value": 26.72,
+      "risk_status": "At Risk",
+      "recommended_action": "Urgent Replenishment",
+      "priority": "Critical",
+      "days_of_cover": 13.2,
+      "recommended_reorder_qty": 10,
+      "estimated_restock_cost": 16.7,
+      "promo_eligible": true,
+      "triggered_rules": [
+        "Rule 1b: stock_level (16) < reorder_point (40)"
+      ]
+    },
+    {
+      "inventory_id": "INV-092",
+      "product_id": "PROD-092",
+      "name": "Quinoa Tri-Color Grain 16oz",
+      "category": "Pantry",
+      "warehouse": "Midwest DC",
+      "stock_level": 16,
+      "reorder_point": 40,
+      "avg_daily_demand": 1.21,
+      "active_promo_discount": 0.0,
+      "cost_price": 10.25,
+      "inventory_value": 164.0,
+      "risk_status": "At Risk",
+      "recommended_action": "Urgent Replenishment",
+      "priority": "Critical",
+      "days_of_cover": 13.2,
+      "recommended_reorder_qty": 10,
+      "estimated_restock_cost": 102.5,
+      "promo_eligible": true,
+      "triggered_rules": [
+        "Rule 1b: stock_level (16) < reorder_point (40)"
+      ]
+    },
+    {
+      "inventory_id": "INV-039",
+      "product_id": "PROD-039",
+      "name": "Mixed Berry Fruit Strips 10ct",
+      "category": "Snacks",
+      "warehouse": "West Coast DC",
+      "stock_level": 24,
+      "reorder_point": 40,
+      "avg_daily_demand": 1.65,
+      "active_promo_discount": 0.0,
+      "cost_price": 5.47,
+      "inventory_value": 131.28,
+      "risk_status": "At Risk",
+      "recommended_action": "Urgent Replenishment",
+      "priority": "Critical",
+      "days_of_cover": 14.5,
+      "recommended_reorder_qty": 11,
+      "estimated_restock_cost": 60.17,
+      "promo_eligible": true,
+      "triggered_rules": [
+        "Rule 1b: stock_level (24) < reorder_point (40)"
+      ]
+    },
+    {
+      "inventory_id": "INV-044",
+      "product_id": "PROD-044",
+      "name": "Cultured Sea Salt Butter 8oz",
+      "category": "Dairy & Chilled",
+      "warehouse": "West Coast DC",
+      "stock_level": 26,
+      "reorder_point": 40,
+      "avg_daily_demand": 1.38,
+      "active_promo_discount": 15.0,
+      "cost_price": 6.15,
+      "inventory_value": 159.9,
+      "risk_status": "At Risk",
+      "recommended_action": "Urgent Replenishment",
+      "priority": "Critical",
+      "days_of_cover": 15.4,
+      "recommended_reorder_qty": 10,
+      "estimated_restock_cost": 61.5,
+      "promo_eligible": true,
+      "triggered_rules": [
+        "Rule 1b: stock_level (26) < reorder_point (40)"
+      ]
+    },
+    {
+      "inventory_id": "INV-013",
+      "product_id": "PROD-013",
+      "name": "Coconut Water Pure 1L",
+      "category": "Beverages",
+      "warehouse": "South DC",
+      "stock_level": 22,
+      "reorder_point": 40,
+      "avg_daily_demand": 1.21,
+      "active_promo_discount": 0.0,
+      "cost_price": 4.33,
+      "inventory_value": 95.26,
+      "risk_status": "At Risk",
+      "recommended_action": "Urgent Replenishment",
+      "priority": "Critical",
+      "days_of_cover": 18.2,
+      "recommended_reorder_qty": 4,
+      "estimated_restock_cost": 17.32,
+      "promo_eligible": true,
+      "triggered_rules": [
+        "Rule 1b: stock_level (22) < reorder_point (40)"
+      ]
+    }
+  ],
+  "model_file": "C:\\Users\\DELL\\Desktop\\tcs-ai-hack\\RetailAI-Planner\\ai-engine\\models\\inventory_rule_engine.joblib"
+}

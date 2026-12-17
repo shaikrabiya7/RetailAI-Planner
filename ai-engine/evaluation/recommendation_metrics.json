@@ -1,0 +1,118 @@
+{
+  "model_type": "Item-Based Collaborative Filtering (Shrinkage Cosine)",
+  "evaluation": {
+    "evaluated_users": 868,
+    "cf_at_5": {
+      "hit_rate": 7.49,
+      "precision": 1.5,
+      "recall": 7.49,
+      "ndcg": 0.0437,
+      "coverage_pct": 100.0
+    },
+    "cf_at_10": {
+      "hit_rate": 14.86,
+      "precision": 1.49,
+      "recall": 14.86,
+      "ndcg": 0.0673,
+      "coverage_pct": 100.0
+    },
+    "popularity_baseline_at_10": {
+      "hit_rate": 14.29,
+      "precision": 1.43,
+      "recall": 14.29,
+      "ndcg": 0.0622,
+      "coverage_pct": 20.0
+    }
+  },
+  "cleaning_report": {
+    "raw_transactions": 10000,
+    "cleaned_transactions": 10000,
+    "unique_user_item_pairs": 8429,
+    "unique_customers": 970,
+    "unique_products": 100,
+    "sparsity_pct": 91.57
+  },
+  "top_pairs": [
+    {
+      "product_a_id": "PROD-051",
+      "product_a_name": "Shredded Mexican Blend 8oz",
+      "product_a_category": "Dairy & Chilled",
+      "product_b_id": "PROD-055",
+      "product_b_name": "Sliced Provolone Deli Pack",
+      "product_b_category": "Dairy & Chilled",
+      "similarity": 0.3734,
+      "co_buyers": 38
+    },
+    {
+      "product_a_id": "PROD-029",
+      "product_a_name": "Trail Mix Cranberry Cashew",
+      "product_a_category": "Snacks",
+      "product_b_id": "PROD-036",
+      "product_b_name": "Classic Guacamole Tub 8oz",
+      "product_b_category": "Snacks",
+      "similarity": 0.3699,
+      "co_buyers": 42
+    },
+    {
+      "product_a_id": "PROD-023",
+      "product_a_name": "Roasted Salted Almonds 10oz",
+      "product_a_category": "Snacks",
+      "product_b_id": "PROD-028",
+      "product_b_name": "Everything Bagel Pita Chips",
+      "product_b_category": "Snacks",
+      "similarity": 0.3673,
+      "co_buyers": 37
+    },
+    {
+      "product_a_id": "PROD-022",
+      "product_a_name": "Blue Corn Tortilla Chips 12oz",
+      "product_a_category": "Snacks",
+      "product_b_id": "PROD-023",
+      "product_b_name": "Roasted Salted Almonds 10oz",
+      "product_b_category": "Snacks",
+      "similarity": 0.3642,
+      "co_buyers": 35
+    },
+    {
+      "product_a_id": "PROD-012",
+      "product_a_name": "Espresso Double Shot 4pk",
+      "product_a_category": "Beverages",
+      "product_b_id": "PROD-017",
+      "product_b_name": "Blood Orange Soda 8pk",
+      "product_b_category": "Beverages",
+      "similarity": 0.3547,
+      "co_buyers": 42
+    },
+    {
+      "product_a_id": "PROD-004",
+      "product_a_name": "Unsweetened Almond Milk 64oz",
+      "product_a_category": "Beverages",
+      "product_b_id": "PROD-012",
+      "product_b_name": "Espresso Double Shot 4pk",
+      "product_b_category": "Beverages",
+      "similarity": 0.3539,
+      "co_buyers": 39
+    },
+    {
+      "product_a_id": "PROD-012",
+      "product_a_name": "Espresso Double Shot 4pk",
+      "product_a_category": "Beverages",
+      "product_b_id": "PROD-020",
+      "product_b_name": "Tonic Water Botanical 6pk",
+      "product_b_category": "Beverages",
+      "similarity": 0.3424,
+      "co_buyers": 41
+    },
+    {
+      "product_a_id": "PROD-026",
+      "product_a_name": "Spicy Jalapeno Kettle Chips",
+      "product_a_category": "Snacks",
+      "product_b_id": "PROD-034",
+      "product_b_name": "Salted Caramel Rice Cakes",
+      "product_b_category": "Snacks",
+      "similarity": 0.3325,
+      "co_buyers": 33
+    }
+  ],
+  "model_file": "C:\\Users\\DELL\\Desktop\\tcs-ai-hack\\RetailAI-Planner\\ai-engine\\models\\product_cf_model.joblib"
+}

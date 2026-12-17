@@ -1,0 +1,501 @@
+product_id,name,category,warehouse,price,cost_price,stock_level,stock_status,elasticity,baseline_units,discount_pct,promo_price,projected_units,promo_cost,projected_revenue,projected_profit,gross_margin_pct
+PROD-001,Sparkling Citrus 12pk,Beverages,Northeast DC,11.49,6.85,56,Ready,1.829,44.6,0,11.49,44.6,0.0,512.45,206.94,40.38
+PROD-001,Sparkling Citrus 12pk,Beverages,Northeast DC,11.49,6.85,56,Ready,1.829,44.6,10,10.34,52.76,60.67,545.54,184.13,33.75
+PROD-001,Sparkling Citrus 12pk,Beverages,Northeast DC,11.49,6.85,56,Ready,1.829,44.6,15,9.77,56.84,97.76,555.33,165.97,29.89
+PROD-001,Sparkling Citrus 12pk,Beverages,Northeast DC,11.49,6.85,56,Ready,1.829,44.6,20,9.19,60.91,140.09,559.76,142.53,25.46
+PROD-001,Sparkling Citrus 12pk,Beverages,Northeast DC,11.49,6.85,56,Ready,1.829,44.6,25,8.62,64.99,186.52,560.21,115.03,20.53
+PROD-002,Cold Brew Coffee 6pk,Beverages,Midwest DC,6.49,3.87,71,Ready,1.829,41.4,0,6.49,41.4,0.0,268.69,108.47,40.37
+PROD-002,Cold Brew Coffee 6pk,Beverages,Midwest DC,6.49,3.87,71,Ready,1.829,41.4,10,5.84,48.97,31.83,285.98,96.47,33.73
+PROD-002,Cold Brew Coffee 6pk,Beverages,Midwest DC,6.49,3.87,71,Ready,1.829,41.4,15,5.52,52.76,51.18,291.24,87.05,29.89
+PROD-002,Cold Brew Coffee 6pk,Beverages,Midwest DC,6.49,3.87,71,Ready,1.829,41.4,20,5.19,56.54,73.5,293.44,74.63,25.43
+PROD-002,Cold Brew Coffee 6pk,Beverages,Midwest DC,6.49,3.87,71,Ready,1.829,41.4,25,4.87,60.33,97.73,293.81,60.33,20.53
+PROD-003,Artisan Dark Roast Beans,Beverages,South DC,12.49,7.71,46,Low Cover,1.829,29.5,0,12.49,29.5,0.0,368.45,141.01,38.27
+PROD-003,Artisan Dark Roast Beans,Beverages,South DC,12.49,7.71,46,Low Cover,1.829,29.5,10,11.24,34.9,43.62,392.28,123.2,31.41
+PROD-003,Artisan Dark Roast Beans,Beverages,South DC,12.49,7.71,46,Low Cover,1.829,29.5,15,10.62,37.59,70.29,399.21,109.39,27.4
+PROD-003,Artisan Dark Roast Beans,Beverages,South DC,12.49,7.71,46,Low Cover,1.829,29.5,20,9.99,40.29,100.72,402.5,91.86,22.82
+PROD-003,Artisan Dark Roast Beans,Beverages,South DC,12.49,7.71,46,Low Cover,1.829,29.5,25,9.37,42.99,134.13,402.82,71.36,17.72
+PROD-004,Unsweetened Almond Milk 64oz,Beverages,West Coast DC,2.49,1.67,16,At Risk,1.829,29.6,0,2.49,29.6,0.0,73.7,24.27,32.93
+PROD-004,Unsweetened Almond Milk 64oz,Beverages,West Coast DC,2.49,1.67,16,At Risk,1.829,29.6,10,2.24,35.01,8.75,78.42,19.96,25.45
+PROD-004,Unsweetened Almond Milk 64oz,Beverages,West Coast DC,2.49,1.67,16,At Risk,1.829,29.6,15,2.12,37.72,13.96,79.97,16.97,21.23
+PROD-004,Unsweetened Almond Milk 64oz,Beverages,West Coast DC,2.49,1.67,16,At Risk,1.829,29.6,20,1.99,40.43,20.22,80.46,12.94,16.08
+PROD-004,Unsweetened Almond Milk 64oz,Beverages,West Coast DC,2.49,1.67,16,At Risk,1.829,29.6,25,1.87,43.13,26.74,80.65,8.63,10.7
+PROD-005,Ginger Root Kombucha 16oz,Beverages,Pacific NW DC,9.49,5.9,56,Ready,1.829,33.3,0,9.49,33.3,0.0,316.02,119.55,37.83
+PROD-005,Ginger Root Kombucha 16oz,Beverages,Pacific NW DC,9.49,5.9,56,Ready,1.829,33.3,10,8.54,39.39,37.42,336.39,103.99,30.91
+PROD-005,Ginger Root Kombucha 16oz,Beverages,Pacific NW DC,9.49,5.9,56,Ready,1.829,33.3,15,8.07,42.44,60.26,342.49,92.09,26.89
+PROD-005,Ginger Root Kombucha 16oz,Beverages,Pacific NW DC,9.49,5.9,56,Ready,1.829,33.3,20,7.59,45.48,86.41,345.19,76.86,22.27
+PROD-005,Ginger Root Kombucha 16oz,Beverages,Pacific NW DC,9.49,5.9,56,Ready,1.829,33.3,25,7.12,48.53,115.02,345.53,59.21,17.13
+PROD-006,Valencian Orange Juice 52oz,Beverages,Northeast DC,12.99,8.69,91,Ready,1.829,31.8,0,12.99,31.8,0.0,413.08,136.74,33.1
+PROD-006,Valencian Orange Juice 52oz,Beverages,Northeast DC,12.99,8.69,91,Ready,1.829,31.8,10,11.69,37.62,48.91,439.78,112.86,25.66
+PROD-006,Valencian Orange Juice 52oz,Beverages,Northeast DC,12.99,8.69,91,Ready,1.829,31.8,15,11.04,40.52,79.01,447.34,95.22,21.29
+PROD-006,Valencian Orange Juice 52oz,Beverages,Northeast DC,12.99,8.69,91,Ready,1.829,31.8,20,10.39,43.43,112.92,451.24,73.83,16.36
+PROD-006,Valencian Orange Juice 52oz,Beverages,Northeast DC,12.99,8.69,91,Ready,1.829,31.8,25,9.74,46.34,150.61,451.35,48.66,10.78
+PROD-007,Matcha Green Tea Latte 4pk,Beverages,Midwest DC,11.49,6.82,69,Ready,1.829,29.5,0,11.49,29.5,0.0,338.95,137.76,40.64
+PROD-007,Matcha Green Tea Latte 4pk,Beverages,Midwest DC,11.49,6.82,69,Ready,1.829,29.5,10,10.34,34.9,40.14,360.87,122.85,34.04
+PROD-007,Matcha Green Tea Latte 4pk,Beverages,Midwest DC,11.49,6.82,69,Ready,1.829,29.5,15,9.77,37.59,64.65,367.25,110.89,30.19
+PROD-007,Matcha Green Tea Latte 4pk,Beverages,Midwest DC,11.49,6.82,69,Ready,1.829,29.5,20,9.19,40.29,92.67,370.27,95.49,25.79
+PROD-007,Matcha Green Tea Latte 4pk,Beverages,Midwest DC,11.49,6.82,69,Ready,1.829,29.5,25,8.62,42.99,123.38,370.57,77.38,20.88
+PROD-008,Electrolyte Berry Hydration 6pk,Beverages,South DC,4.99,3.26,94,Ready,1.829,30.9,0,4.99,30.9,0.0,154.19,53.46,34.67
+PROD-008,Electrolyte Berry Hydration 6pk,Beverages,South DC,4.99,3.26,94,Ready,1.829,30.9,10,4.49,36.55,18.27,164.11,44.96,27.39
+PROD-008,Electrolyte Berry Hydration 6pk,Beverages,South DC,4.99,3.26,94,Ready,1.829,30.9,15,4.24,39.38,29.54,166.97,38.59,23.11
+PROD-008,Electrolyte Berry Hydration 6pk,Beverages,South DC,4.99,3.26,94,Ready,1.829,30.9,20,3.99,42.2,42.2,168.38,30.81,18.3
+PROD-008,Electrolyte Berry Hydration 6pk,Beverages,South DC,4.99,3.26,94,Ready,1.829,30.9,25,3.74,45.03,56.29,168.41,21.61,12.83
+PROD-009,Mountain Spring Water 24pk,Beverages,West Coast DC,4.99,3.42,98,Ready,1.829,30.6,0,4.99,30.6,0.0,152.69,48.04,31.46
+PROD-009,Mountain Spring Water 24pk,Beverages,West Coast DC,4.99,3.42,98,Ready,1.829,30.6,10,4.49,36.2,18.1,162.54,38.73,23.83
+PROD-009,Mountain Spring Water 24pk,Beverages,West Coast DC,4.99,3.42,98,Ready,1.829,30.6,15,4.24,39.0,29.25,165.36,31.98,19.34
+PROD-009,Mountain Spring Water 24pk,Beverages,West Coast DC,4.99,3.42,98,Ready,1.829,30.6,20,3.99,41.79,41.79,166.74,23.82,14.29
+PROD-009,Mountain Spring Water 24pk,Beverages,West Coast DC,4.99,3.42,98,Ready,1.829,30.6,25,3.74,44.59,55.74,166.77,14.27,8.56
+PROD-010,Vanilla Oat Creamer 32oz,Beverages,Pacific NW DC,7.99,4.64,40,Low Cover,1.829,43.3,0,7.99,43.3,0.0,345.97,145.06,41.93
+PROD-010,Vanilla Oat Creamer 32oz,Beverages,Pacific NW DC,7.99,4.64,40,Low Cover,1.829,43.3,10,7.19,51.22,40.98,368.27,130.61,35.47
+PROD-010,Vanilla Oat Creamer 32oz,Beverages,Pacific NW DC,7.99,4.64,40,Low Cover,1.829,43.3,15,6.79,55.18,66.22,374.67,118.64,31.66
+PROD-010,Vanilla Oat Creamer 32oz,Beverages,Pacific NW DC,7.99,4.64,40,Low Cover,1.829,43.3,20,6.39,59.14,94.62,377.9,103.5,27.39
+PROD-010,Vanilla Oat Creamer 32oz,Beverages,Pacific NW DC,7.99,4.64,40,Low Cover,1.829,43.3,25,5.99,63.1,126.2,377.97,85.19,22.54
+PROD-011,Hibiscus Iced Tea 12pk,Beverages,Northeast DC,11.49,6.87,47,Low Cover,1.829,43.1,0,11.49,43.1,0.0,495.22,199.12,40.21
+PROD-011,Hibiscus Iced Tea 12pk,Beverages,Northeast DC,11.49,6.87,47,Low Cover,1.829,43.1,10,10.34,50.98,58.63,527.13,176.9,33.56
+PROD-011,Hibiscus Iced Tea 12pk,Beverages,Northeast DC,11.49,6.87,47,Low Cover,1.829,43.1,15,9.77,54.92,94.46,536.57,159.27,29.68
+PROD-011,Hibiscus Iced Tea 12pk,Beverages,Northeast DC,11.49,6.87,47,Low Cover,1.829,43.1,20,9.19,58.87,135.4,541.02,136.58,25.24
+PROD-011,Hibiscus Iced Tea 12pk,Beverages,Northeast DC,11.49,6.87,47,Low Cover,1.829,43.1,25,8.62,62.81,180.26,541.42,109.92,20.3
+PROD-012,Espresso Double Shot 4pk,Beverages,Midwest DC,10.99,7.57,66,Ready,1.829,34.7,0,10.99,34.7,0.0,381.35,118.67,31.12
+PROD-012,Espresso Double Shot 4pk,Beverages,Midwest DC,10.99,7.57,66,Ready,1.829,34.7,10,9.89,41.05,45.15,405.98,95.24,23.46
+PROD-012,Espresso Double Shot 4pk,Beverages,Midwest DC,10.99,7.57,66,Ready,1.829,34.7,15,9.34,44.22,72.96,413.01,78.27,18.95
+PROD-012,Espresso Double Shot 4pk,Beverages,Midwest DC,10.99,7.57,66,Ready,1.829,34.7,20,8.79,47.39,104.26,416.56,57.82,13.88
+PROD-012,Espresso Double Shot 4pk,Beverages,Midwest DC,10.99,7.57,66,Ready,1.829,34.7,25,8.24,50.57,139.07,416.7,33.88,8.13
+PROD-013,Coconut Water Pure 1L,Beverages,South DC,6.99,4.33,22,At Risk,1.829,35.1,0,6.99,35.1,0.0,245.35,93.37,38.05
+PROD-013,Coconut Water Pure 1L,Beverages,South DC,6.99,4.33,22,At Risk,1.829,35.1,10,6.29,41.52,29.06,261.16,81.38,31.16
+PROD-013,Coconut Water Pure 1L,Beverages,South DC,6.99,4.33,22,At Risk,1.829,35.1,15,5.94,44.73,46.97,265.7,72.02,27.1
+PROD-013,Coconut Water Pure 1L,Beverages,South DC,6.99,4.33,22,At Risk,1.829,35.1,20,5.59,47.94,67.12,267.98,60.4,22.54
+PROD-013,Coconut Water Pure 1L,Beverages,South DC,6.99,4.33,22,At Risk,1.829,35.1,25,5.24,51.15,89.51,268.03,46.55,17.37
+PROD-014,Tart Cherry Nectar 32oz,Beverages,West Coast DC,12.49,7.59,61,Ready,1.829,34.8,0,12.49,34.8,0.0,434.65,170.52,39.23
+PROD-014,Tart Cherry Nectar 32oz,Beverages,West Coast DC,12.49,7.59,61,Ready,1.829,34.8,10,11.24,41.16,51.45,462.64,150.23,32.47
+PROD-014,Tart Cherry Nectar 32oz,Beverages,West Coast DC,12.49,7.59,61,Ready,1.829,34.8,15,10.62,44.35,82.93,471.0,134.38,28.53
+PROD-014,Tart Cherry Nectar 32oz,Beverages,West Coast DC,12.49,7.59,61,Ready,1.829,34.8,20,9.99,47.53,118.83,474.82,114.07,24.02
+PROD-014,Tart Cherry Nectar 32oz,Beverages,West Coast DC,12.49,7.59,61,Ready,1.829,34.8,25,9.37,50.71,158.22,475.15,90.26,19.0
+PROD-015,Organic Lemonade 64oz,Beverages,Pacific NW DC,13.49,7.83,46,Low Cover,1.829,34.2,0,13.49,34.2,0.0,461.36,193.57,41.96
+PROD-015,Organic Lemonade 64oz,Beverages,Pacific NW DC,13.49,7.83,46,Low Cover,1.829,34.2,10,12.14,40.46,54.62,491.18,174.38,35.5
+PROD-015,Organic Lemonade 64oz,Beverages,Pacific NW DC,13.49,7.83,46,Low Cover,1.829,34.2,15,11.47,43.58,88.03,499.86,158.63,31.73
+PROD-015,Organic Lemonade 64oz,Beverages,Pacific NW DC,13.49,7.83,46,Low Cover,1.829,34.2,20,10.79,46.71,126.12,504.0,138.26,27.43
+PROD-015,Organic Lemonade 64oz,Beverages,Pacific NW DC,13.49,7.83,46,Low Cover,1.829,34.2,25,10.12,49.84,167.96,504.38,114.13,22.63
+PROD-016,Decaf Medium Roast Pods 12ct,Beverages,Northeast DC,15.99,10.57,47,Low Cover,1.829,33.7,0,15.99,33.7,0.0,538.86,182.65,33.9
+PROD-016,Decaf Medium Roast Pods 12ct,Beverages,Northeast DC,15.99,10.57,47,Low Cover,1.829,33.7,10,14.39,39.86,63.78,573.59,152.27,26.55
+PROD-016,Decaf Medium Roast Pods 12ct,Beverages,Northeast DC,15.99,10.57,47,Low Cover,1.829,33.7,15,13.59,42.95,103.08,583.69,129.71,22.22
+PROD-016,Decaf Medium Roast Pods 12ct,Beverages,Northeast DC,15.99,10.57,47,Low Cover,1.829,33.7,20,12.79,46.03,147.3,588.72,102.19,17.36
+PROD-016,Decaf Medium Roast Pods 12ct,Beverages,Northeast DC,15.99,10.57,47,Low Cover,1.829,33.7,25,11.99,49.11,196.44,588.83,69.74,11.84
+PROD-017,Blood Orange Soda 8pk,Beverages,Midwest DC,11.99,8.12,126,Ready,1.829,35.7,0,11.99,35.7,0.0,428.04,138.16,32.28
+PROD-017,Blood Orange Soda 8pk,Beverages,Midwest DC,11.99,8.12,126,Ready,1.829,35.7,10,10.79,42.23,50.68,455.66,112.75,24.75
+PROD-017,Blood Orange Soda 8pk,Beverages,Midwest DC,11.99,8.12,126,Ready,1.829,35.7,15,10.19,45.49,81.88,463.54,94.16,20.31
+PROD-017,Blood Orange Soda 8pk,Beverages,Midwest DC,11.99,8.12,126,Ready,1.829,35.7,20,9.59,48.76,117.02,467.61,71.68,15.33
+PROD-017,Blood Orange Soda 8pk,Beverages,Midwest DC,11.99,8.12,126,Ready,1.829,35.7,25,8.99,52.02,156.06,467.66,45.26,9.68
+PROD-018,Peach White Tea 6pk,Beverages,South DC,7.99,4.81,95,Ready,1.829,35.2,0,7.99,35.2,0.0,281.25,111.94,39.8
+PROD-018,Peach White Tea 6pk,Beverages,South DC,7.99,4.81,95,Ready,1.829,35.2,10,7.19,41.64,33.31,299.39,99.1,33.1
+PROD-018,Peach White Tea 6pk,Beverages,South DC,7.99,4.81,95,Ready,1.829,35.2,15,6.79,44.86,53.83,304.6,88.82,29.16
+PROD-018,Peach White Tea 6pk,Beverages,South DC,7.99,4.81,95,Ready,1.829,35.2,20,6.39,48.08,76.93,307.23,75.97,24.73
+PROD-018,Peach White Tea 6pk,Beverages,South DC,7.99,4.81,95,Ready,1.829,35.2,25,5.99,51.3,102.6,307.29,60.53,19.7
+PROD-019,Protein Cold Shake Chocolate 4pk,Beverages,West Coast DC,12.49,7.68,46,Low Cover,1.829,41.1,0,12.49,41.1,0.0,513.34,197.69,38.51
+PROD-019,Protein Cold Shake Chocolate 4pk,Beverages,West Coast DC,12.49,7.68,46,Low Cover,1.829,41.1,10,11.24,48.62,60.77,546.49,173.09,31.67
+PROD-019,Protein Cold Shake Chocolate 4pk,Beverages,West Coast DC,12.49,7.68,46,Low Cover,1.829,41.1,15,10.62,52.38,97.95,556.28,154.0,27.68
+PROD-019,Protein Cold Shake Chocolate 4pk,Beverages,West Coast DC,12.49,7.68,46,Low Cover,1.829,41.1,20,9.99,56.13,140.33,560.74,129.66,23.12
+PROD-019,Protein Cold Shake Chocolate 4pk,Beverages,West Coast DC,12.49,7.68,46,Low Cover,1.829,41.1,25,9.37,59.89,186.86,561.17,101.21,18.04
+PROD-020,Tonic Water Botanical 6pk,Beverages,Pacific NW DC,4.49,3.04,46,Low Cover,1.829,43.3,0,4.49,43.3,0.0,194.42,62.79,32.29
+PROD-020,Tonic Water Botanical 6pk,Beverages,Pacific NW DC,4.49,3.04,46,Low Cover,1.829,43.3,10,4.04,51.22,23.05,206.93,51.22,24.75
+PROD-020,Tonic Water Botanical 6pk,Beverages,Pacific NW DC,4.49,3.04,46,Low Cover,1.829,43.3,15,3.82,55.18,36.97,210.79,43.04,20.42
+PROD-020,Tonic Water Botanical 6pk,Beverages,Pacific NW DC,4.49,3.04,46,Low Cover,1.829,43.3,20,3.59,59.14,53.23,212.31,32.53,15.32
+PROD-020,Tonic Water Botanical 6pk,Beverages,Pacific NW DC,4.49,3.04,46,Low Cover,1.829,43.3,25,3.37,63.1,70.67,212.65,20.82,9.79
+PROD-021,Kettle Sea Salt Chips 8oz,Snacks,Northeast DC,6.49,3.66,57,Ready,1.929,31.9,0,6.49,31.9,0.0,207.03,90.28,43.61
+PROD-021,Kettle Sea Salt Chips 8oz,Snacks,Northeast DC,6.49,3.66,57,Ready,1.929,31.9,10,5.84,38.05,24.73,222.21,82.95,37.33
+PROD-021,Kettle Sea Salt Chips 8oz,Snacks,Northeast DC,6.49,3.66,57,Ready,1.929,31.9,15,5.52,41.13,39.9,227.04,76.5,33.7
+PROD-021,Kettle Sea Salt Chips 8oz,Snacks,Northeast DC,6.49,3.66,57,Ready,1.929,31.9,20,5.19,44.21,57.47,229.45,67.64,29.48
+PROD-021,Kettle Sea Salt Chips 8oz,Snacks,Northeast DC,6.49,3.66,57,Ready,1.929,31.9,25,4.87,47.28,76.59,230.25,57.21,24.85
+PROD-022,Blue Corn Tortilla Chips 12oz,Snacks,Midwest DC,10.49,6.59,75,Ready,1.929,32.3,0,10.49,32.3,0.0,338.83,125.97,37.18
+PROD-022,Blue Corn Tortilla Chips 12oz,Snacks,Midwest DC,10.49,6.59,75,Ready,1.929,32.3,10,9.44,38.53,40.46,363.72,109.81,30.19
+PROD-022,Blue Corn Tortilla Chips 12oz,Snacks,Midwest DC,10.49,6.59,75,Ready,1.929,32.3,15,8.92,41.65,65.39,371.52,97.04,26.12
+PROD-022,Blue Corn Tortilla Chips 12oz,Snacks,Midwest DC,10.49,6.59,75,Ready,1.929,32.3,20,8.39,44.76,94.0,375.54,80.57,21.45
+PROD-022,Blue Corn Tortilla Chips 12oz,Snacks,Midwest DC,10.49,6.59,75,Ready,1.929,32.3,25,7.87,47.88,125.45,376.82,61.29,16.26
+PROD-023,Roasted Salted Almonds 10oz,Snacks,South DC,3.99,2.41,71,Ready,1.929,29.0,0,3.99,29.0,0.0,115.71,45.82,39.6
+PROD-023,Roasted Salted Almonds 10oz,Snacks,South DC,3.99,2.41,71,Ready,1.929,29.0,10,3.59,34.59,13.84,124.18,40.82,32.87
+PROD-023,Roasted Salted Almonds 10oz,Snacks,South DC,3.99,2.41,71,Ready,1.929,29.0,15,3.39,37.39,22.43,126.75,36.64,28.91
+PROD-023,Roasted Salted Almonds 10oz,Snacks,South DC,3.99,2.41,71,Ready,1.929,29.0,20,3.19,40.19,32.15,128.21,31.35,24.45
+PROD-023,Roasted Salted Almonds 10oz,Snacks,South DC,3.99,2.41,71,Ready,1.929,29.0,25,2.99,42.99,42.99,128.54,24.93,19.4
+PROD-024,White Cheddar Popcorn 6oz,Snacks,West Coast DC,3.99,2.51,75,Ready,1.929,32.0,0,3.99,32.0,0.0,127.68,47.36,37.09
+PROD-024,White Cheddar Popcorn 6oz,Snacks,West Coast DC,3.99,2.51,75,Ready,1.929,32.0,10,3.59,38.17,15.27,137.03,41.22,30.08
+PROD-024,White Cheddar Popcorn 6oz,Snacks,West Coast DC,3.99,2.51,75,Ready,1.929,32.0,15,3.39,41.26,24.76,139.87,36.31,25.96
+PROD-024,White Cheddar Popcorn 6oz,Snacks,West Coast DC,3.99,2.51,75,Ready,1.929,32.0,20,3.19,44.35,35.48,141.48,30.16,21.32
+PROD-024,White Cheddar Popcorn 6oz,Snacks,West Coast DC,3.99,2.51,75,Ready,1.929,32.0,25,2.99,47.43,47.43,141.82,22.77,16.05
+PROD-025,Dark Chocolate Pretzel Bites,Snacks,Pacific NW DC,7.99,5.11,81,Ready,1.929,31.3,0,7.99,31.3,0.0,250.09,90.14,36.05
+PROD-025,Dark Chocolate Pretzel Bites,Snacks,Pacific NW DC,7.99,5.11,81,Ready,1.929,31.3,10,7.19,37.34,29.87,268.47,77.67,28.93
+PROD-025,Dark Chocolate Pretzel Bites,Snacks,Pacific NW DC,7.99,5.11,81,Ready,1.929,31.3,15,6.79,40.36,48.43,274.04,67.8,24.74
+PROD-025,Dark Chocolate Pretzel Bites,Snacks,Pacific NW DC,7.99,5.11,81,Ready,1.929,31.3,20,6.39,43.38,69.41,277.2,55.53,20.03
+PROD-025,Dark Chocolate Pretzel Bites,Snacks,Pacific NW DC,7.99,5.11,81,Ready,1.929,31.3,25,5.99,46.39,92.78,277.88,40.82,14.69
+PROD-026,Spicy Jalapeno Kettle Chips,Snacks,Northeast DC,4.99,2.77,70,Ready,1.929,31.3,0,4.99,31.3,0.0,156.19,69.49,44.49
+PROD-026,Spicy Jalapeno Kettle Chips,Snacks,Northeast DC,4.99,2.77,70,Ready,1.929,31.3,10,4.49,37.34,18.67,167.66,64.22,38.31
+PROD-026,Spicy Jalapeno Kettle Chips,Snacks,Northeast DC,4.99,2.77,70,Ready,1.929,31.3,15,4.24,40.36,30.27,171.13,59.33,34.67
+PROD-026,Spicy Jalapeno Kettle Chips,Snacks,Northeast DC,4.99,2.77,70,Ready,1.929,31.3,20,3.99,43.38,43.38,173.09,52.92,30.58
+PROD-026,Spicy Jalapeno Kettle Chips,Snacks,Northeast DC,4.99,2.77,70,Ready,1.929,31.3,25,3.74,46.39,57.99,173.5,45.0,25.94
+PROD-027,Honey Mustard Pretzel Twists,Snacks,Midwest DC,6.99,4.26,123,Ready,1.929,31.1,0,6.99,31.1,0.0,217.39,84.9,39.06
+PROD-027,Honey Mustard Pretzel Twists,Snacks,Midwest DC,6.99,4.26,123,Ready,1.929,31.1,10,6.29,37.1,25.97,233.36,75.31,32.27
+PROD-027,Honey Mustard Pretzel Twists,Snacks,Midwest DC,6.99,4.26,123,Ready,1.929,31.1,15,5.94,40.1,42.1,238.19,67.37,28.28
+PROD-027,Honey Mustard Pretzel Twists,Snacks,Midwest DC,6.99,4.26,123,Ready,1.929,31.1,20,5.59,43.1,60.34,240.93,57.32,23.79
+PROD-027,Honey Mustard Pretzel Twists,Snacks,Midwest DC,6.99,4.26,123,Ready,1.929,31.1,25,5.24,46.1,80.67,241.56,45.18,18.7
+PROD-028,Everything Bagel Pita Chips,Snacks,South DC,11.49,6.76,99,Ready,1.929,39.8,0,11.49,39.8,0.0,457.3,188.25,41.17
+PROD-028,Everything Bagel Pita Chips,Snacks,South DC,11.49,6.76,99,Ready,1.929,39.8,10,10.34,47.48,54.6,490.94,169.98,34.62
+PROD-028,Everything Bagel Pita Chips,Snacks,South DC,11.49,6.76,99,Ready,1.929,39.8,15,9.77,51.32,88.27,501.4,154.47,30.81
+PROD-028,Everything Bagel Pita Chips,Snacks,South DC,11.49,6.76,99,Ready,1.929,39.8,20,9.19,55.15,126.85,506.83,134.01,26.44
+PROD-028,Everything Bagel Pita Chips,Snacks,South DC,11.49,6.76,99,Ready,1.929,39.8,25,8.62,58.99,169.3,508.49,109.72,21.58
+PROD-029,Trail Mix Cranberry Cashew,Snacks,West Coast DC,3.49,1.88,108,Ready,1.929,40.9,0,3.49,40.9,0.0,142.74,65.85,46.13
+PROD-029,Trail Mix Cranberry Cashew,Snacks,West Coast DC,3.49,1.88,108,Ready,1.929,40.9,10,3.14,48.79,17.08,153.2,61.48,40.13
+PROD-029,Trail Mix Cranberry Cashew,Snacks,West Coast DC,3.49,1.88,108,Ready,1.929,40.9,15,2.97,52.73,27.42,156.61,57.48,36.7
+PROD-029,Trail Mix Cranberry Cashew,Snacks,West Coast DC,3.49,1.88,108,Ready,1.929,40.9,20,2.79,56.68,39.68,158.14,51.58,32.62
+PROD-029,Trail Mix Cranberry Cashew,Snacks,West Coast DC,3.49,1.88,108,Ready,1.929,40.9,25,2.62,60.62,52.74,158.82,44.86,28.24
+PROD-030,Garlic Hummus Dip 10oz,Snacks,Pacific NW DC,4.49,2.47,82,Ready,1.929,43.0,0,4.49,43.0,0.0,193.07,86.86,44.99
+PROD-030,Garlic Hummus Dip 10oz,Snacks,Pacific NW DC,4.49,2.47,82,Ready,1.929,43.0,10,4.04,51.29,23.08,207.21,80.53,38.86
+PROD-030,Garlic Hummus Dip 10oz,Snacks,Pacific NW DC,4.49,2.47,82,Ready,1.929,43.0,15,3.82,55.44,37.14,211.78,74.84,35.34
+PROD-030,Garlic Hummus Dip 10oz,Snacks,Pacific NW DC,4.49,2.47,82,Ready,1.929,43.0,20,3.59,59.59,53.63,213.93,66.74,31.2
+PROD-030,Garlic Hummus Dip 10oz,Snacks,Pacific NW DC,4.49,2.47,82,Ready,1.929,43.0,25,3.37,63.74,71.39,214.8,57.37,26.71
+PROD-031,Sweet Potato Crinkle Chips,Snacks,Northeast DC,6.49,3.93,29,At Risk,1.929,31.1,0,6.49,31.1,0.0,201.84,79.62,39.45
+PROD-031,Sweet Potato Crinkle Chips,Snacks,Northeast DC,6.49,3.93,29,At Risk,1.929,31.1,10,5.84,37.1,24.12,216.66,70.86,32.71
+PROD-031,Sweet Potato Crinkle Chips,Snacks,Northeast DC,6.49,3.93,29,At Risk,1.929,31.1,15,5.52,40.1,38.9,221.35,63.76,28.8
+PROD-031,Sweet Potato Crinkle Chips,Snacks,Northeast DC,6.49,3.93,29,At Risk,1.929,31.1,20,5.19,43.1,56.03,223.69,54.31,24.28
+PROD-031,Sweet Potato Crinkle Chips,Snacks,Northeast DC,6.49,3.93,29,At Risk,1.929,31.1,25,4.87,46.1,74.68,224.51,43.33,19.3
+PROD-032,Aged Cheddar Cheese Crisps,Snacks,Midwest DC,8.99,5.27,105,Ready,1.929,30.0,0,8.99,30.0,0.0,269.7,111.6,41.38
+PROD-032,Aged Cheddar Cheese Crisps,Snacks,Midwest DC,8.99,5.27,105,Ready,1.929,30.0,10,8.09,35.79,32.21,289.54,100.93,34.86
+PROD-032,Aged Cheddar Cheese Crisps,Snacks,Midwest DC,8.99,5.27,105,Ready,1.929,30.0,15,7.64,38.68,52.22,295.52,91.67,31.02
+PROD-032,Aged Cheddar Cheese Crisps,Snacks,Midwest DC,8.99,5.27,105,Ready,1.929,30.0,20,7.19,41.57,74.83,298.89,79.81,26.7
+PROD-032,Aged Cheddar Cheese Crisps,Snacks,Midwest DC,8.99,5.27,105,Ready,1.929,30.0,25,6.74,44.47,100.06,299.73,65.37,21.81
+PROD-033,Roasted Chickpea Crunch BBQ,Snacks,South DC,11.49,6.49,47,Low Cover,1.929,28.2,0,11.49,28.2,0.0,324.02,141.0,43.52
+PROD-033,Roasted Chickpea Crunch BBQ,Snacks,South DC,11.49,6.49,47,Low Cover,1.929,28.2,10,10.34,33.64,38.69,347.84,129.51,37.23
+PROD-033,Roasted Chickpea Crunch BBQ,Snacks,South DC,11.49,6.49,47,Low Cover,1.929,28.2,15,9.77,36.36,62.54,355.24,119.26,33.57
+PROD-033,Roasted Chickpea Crunch BBQ,Snacks,South DC,11.49,6.49,47,Low Cover,1.929,28.2,20,9.19,39.08,89.88,359.15,105.52,29.38
+PROD-033,Roasted Chickpea Crunch BBQ,Snacks,South DC,11.49,6.49,47,Low Cover,1.929,28.2,25,8.62,41.8,119.97,360.32,89.03,24.71
+PROD-034,Salted Caramel Rice Cakes,Snacks,West Coast DC,3.99,2.2,56,Ready,1.929,29.5,0,3.99,29.5,0.0,117.71,52.8,44.86
+PROD-034,Salted Caramel Rice Cakes,Snacks,West Coast DC,3.99,2.2,56,Ready,1.929,29.5,10,3.59,35.19,14.08,126.33,48.91,38.72
+PROD-034,Salted Caramel Rice Cakes,Snacks,West Coast DC,3.99,2.2,56,Ready,1.929,29.5,15,3.39,38.04,22.82,128.96,45.27,35.1
+PROD-034,Salted Caramel Rice Cakes,Snacks,West Coast DC,3.99,2.2,56,Ready,1.929,29.5,20,3.19,40.88,32.7,130.41,40.47,31.03
+PROD-034,Salted Caramel Rice Cakes,Snacks,West Coast DC,3.99,2.2,56,Ready,1.929,29.5,25,2.99,43.73,43.73,130.75,34.55,26.42
+PROD-035,Chili Lime Plantain Chips,Snacks,Pacific NW DC,5.99,3.59,74,Ready,1.929,30.3,0,5.99,30.3,0.0,181.5,72.72,40.07
+PROD-035,Chili Lime Plantain Chips,Snacks,Pacific NW DC,5.99,3.59,74,Ready,1.929,30.3,10,5.39,36.14,21.68,194.79,65.05,33.4
+PROD-035,Chili Lime Plantain Chips,Snacks,Pacific NW DC,5.99,3.59,74,Ready,1.929,30.3,15,5.09,39.07,35.16,198.87,58.61,29.47
+PROD-035,Chili Lime Plantain Chips,Snacks,Pacific NW DC,5.99,3.59,74,Ready,1.929,30.3,20,4.79,41.99,50.39,201.13,50.39,25.05
+PROD-035,Chili Lime Plantain Chips,Snacks,Pacific NW DC,5.99,3.59,74,Ready,1.929,30.3,25,4.49,44.91,67.36,201.65,40.42,20.04
+PROD-036,Classic Guacamole Tub 8oz,Snacks,Northeast DC,6.99,3.66,124,Ready,1.929,30.5,0,6.99,30.5,0.0,213.19,101.56,47.64
+PROD-036,Classic Guacamole Tub 8oz,Snacks,Northeast DC,6.99,3.66,124,Ready,1.929,30.5,10,6.29,36.38,25.47,228.83,95.68,41.81
+PROD-036,Classic Guacamole Tub 8oz,Snacks,Northeast DC,6.99,3.66,124,Ready,1.929,30.5,15,5.94,39.33,41.3,233.62,89.67,38.38
+PROD-036,Classic Guacamole Tub 8oz,Snacks,Northeast DC,6.99,3.66,124,Ready,1.929,30.5,20,5.59,42.27,59.18,236.29,81.58,34.53
+PROD-036,Classic Guacamole Tub 8oz,Snacks,Northeast DC,6.99,3.66,124,Ready,1.929,30.5,25,5.24,45.21,79.12,236.9,71.43,30.15
+PROD-037,Peanut Butter Filled Pretzels,Snacks,Midwest DC,9.49,5.11,43,Low Cover,1.929,40.0,0,9.49,40.0,0.0,379.6,175.2,46.15
+PROD-037,Peanut Butter Filled Pretzels,Snacks,Midwest DC,9.49,5.11,43,Low Cover,1.929,40.0,10,8.54,47.72,45.33,407.53,163.68,40.16
+PROD-037,Peanut Butter Filled Pretzels,Snacks,Midwest DC,9.49,5.11,43,Low Cover,1.929,40.0,15,8.07,51.57,73.23,416.17,152.65,36.68
+PROD-037,Peanut Butter Filled Pretzels,Snacks,Midwest DC,9.49,5.11,43,Low Cover,1.929,40.0,20,7.59,55.43,105.32,420.71,137.47,32.67
+PROD-037,Peanut Butter Filled Pretzels,Snacks,Midwest DC,9.49,5.11,43,Low Cover,1.929,40.0,25,7.12,59.29,140.52,422.14,119.17,28.23
+PROD-038,Wasabi Soy Rice Crackers,Snacks,South DC,5.49,3.51,83,Ready,1.929,40.3,0,5.49,40.3,0.0,221.25,79.79,36.07
+PROD-038,Wasabi Soy Rice Crackers,Snacks,South DC,5.49,3.51,83,Ready,1.929,40.3,10,4.94,48.07,26.44,237.47,68.74,28.95
+PROD-038,Wasabi Soy Rice Crackers,Snacks,South DC,5.49,3.51,83,Ready,1.929,40.3,15,4.67,51.96,42.61,242.65,60.27,24.84
+PROD-038,Wasabi Soy Rice Crackers,Snacks,South DC,5.49,3.51,83,Ready,1.929,40.3,20,4.39,55.85,61.44,245.18,49.15,20.05
+PROD-038,Wasabi Soy Rice Crackers,Snacks,South DC,5.49,3.51,83,Ready,1.929,40.3,25,4.12,59.73,81.83,246.09,36.44,14.81
+PROD-039,Mixed Berry Fruit Strips 10ct,Snacks,West Coast DC,9.49,5.47,24,At Risk,1.929,40.6,0,9.49,40.6,0.0,385.29,163.21,42.36
+PROD-039,Mixed Berry Fruit Strips 10ct,Snacks,West Coast DC,9.49,5.47,24,At Risk,1.929,40.6,10,8.54,48.43,46.01,413.59,148.68,35.95
+PROD-039,Mixed Berry Fruit Strips 10ct,Snacks,West Coast DC,9.49,5.47,24,At Risk,1.929,40.6,15,8.07,52.35,74.34,422.46,136.11,32.22
+PROD-039,Mixed Berry Fruit Strips 10ct,Snacks,West Coast DC,9.49,5.47,24,At Risk,1.929,40.6,20,7.59,56.26,106.89,427.01,119.27,27.93
+PROD-039,Mixed Berry Fruit Strips 10ct,Snacks,West Coast DC,9.49,5.47,24,At Risk,1.929,40.6,25,7.12,60.18,142.63,428.48,99.3,23.17
+PROD-040,Smokehouse Beef Jerky 3oz,Snacks,Pacific NW DC,7.49,3.97,72,Ready,1.929,30.0,0,7.49,30.0,0.0,224.7,105.6,47.0
+PROD-040,Smokehouse Beef Jerky 3oz,Snacks,Pacific NW DC,7.49,3.97,72,Ready,1.929,30.0,10,6.74,35.79,26.84,241.22,99.14,41.1
+PROD-040,Smokehouse Beef Jerky 3oz,Snacks,Pacific NW DC,7.49,3.97,72,Ready,1.929,30.0,15,6.37,38.68,43.32,246.39,92.83,37.68
+PROD-040,Smokehouse Beef Jerky 3oz,Snacks,Pacific NW DC,7.49,3.97,72,Ready,1.929,30.0,20,5.99,41.57,62.36,249.0,83.97,33.72
+PROD-040,Smokehouse Beef Jerky 3oz,Snacks,Pacific NW DC,7.49,3.97,72,Ready,1.929,30.0,25,5.62,44.47,83.16,249.92,73.38,29.36
+PROD-041,Organic Whole Milk 1G,Dairy & Chilled,Northeast DC,12.99,9.24,73,Ready,1.639,26.9,0,12.99,26.9,0.0,349.43,100.88,28.87
+PROD-041,Organic Whole Milk 1G,Dairy & Chilled,Northeast DC,12.99,9.24,73,Ready,1.639,26.9,10,11.69,31.31,40.7,366.01,76.71,20.96
+PROD-041,Organic Whole Milk 1G,Dairy & Chilled,Northeast DC,12.99,9.24,73,Ready,1.639,26.9,15,11.04,33.51,65.34,369.95,60.32,16.3
+PROD-041,Organic Whole Milk 1G,Dairy & Chilled,Northeast DC,12.99,9.24,73,Ready,1.639,26.9,20,10.39,35.72,92.87,371.13,41.08,11.07
+PROD-041,Organic Whole Milk 1G,Dairy & Chilled,Northeast DC,12.99,9.24,73,Ready,1.639,26.9,25,9.74,37.92,123.24,369.34,18.96,5.13
+PROD-042,Greek Yogurt Vanilla 32oz,Dairy & Chilled,Midwest DC,5.49,4.01,120,Ready,1.639,25.7,0,5.49,25.7,0.0,141.09,38.04,26.96
+PROD-042,Greek Yogurt Vanilla 32oz,Dairy & Chilled,Midwest DC,5.49,4.01,120,Ready,1.639,25.7,10,4.94,29.91,16.45,147.76,27.82,18.83
+PROD-042,Greek Yogurt Vanilla 32oz,Dairy & Chilled,Midwest DC,5.49,4.01,120,Ready,1.639,25.7,15,4.67,32.02,26.26,149.53,21.13,14.13
+PROD-042,Greek Yogurt Vanilla 32oz,Dairy & Chilled,Midwest DC,5.49,4.01,120,Ready,1.639,25.7,20,4.39,34.12,37.53,149.79,12.97,8.66
+PROD-042,Greek Yogurt Vanilla 32oz,Dairy & Chilled,Midwest DC,5.49,4.01,120,Ready,1.639,25.7,25,4.12,36.23,49.64,149.27,3.99,2.67
+PROD-043,Pasture Raised Eggs 12ct,Dairy & Chilled,South DC,8.49,5.29,70,Ready,1.639,26.2,0,8.49,26.2,0.0,222.44,83.84,37.69
+PROD-043,Pasture Raised Eggs 12ct,Dairy & Chilled,South DC,8.49,5.29,70,Ready,1.639,26.2,10,7.64,30.49,25.92,232.94,71.65,30.76
+PROD-043,Pasture Raised Eggs 12ct,Dairy & Chilled,South DC,8.49,5.29,70,Ready,1.639,26.2,15,7.22,32.64,41.45,235.66,63.0,26.73
+PROD-043,Pasture Raised Eggs 12ct,Dairy & Chilled,South DC,8.49,5.29,70,Ready,1.639,26.2,20,6.79,34.79,59.14,236.22,52.19,22.09
+PROD-043,Pasture Raised Eggs 12ct,Dairy & Chilled,South DC,8.49,5.29,70,Ready,1.639,26.2,25,6.37,36.94,78.31,235.31,39.9,16.95
+PROD-044,Cultured Sea Salt Butter 8oz,Dairy & Chilled,West Coast DC,8.49,6.15,26,At Risk,1.639,28.0,0,8.49,28.0,0.0,237.72,65.52,27.56
+PROD-044,Cultured Sea Salt Butter 8oz,Dairy & Chilled,West Coast DC,8.49,6.15,26,At Risk,1.639,28.0,10,7.64,32.59,27.7,248.99,48.56,19.5
+PROD-044,Cultured Sea Salt Butter 8oz,Dairy & Chilled,West Coast DC,8.49,6.15,26,At Risk,1.639,28.0,15,7.22,34.88,44.3,251.83,37.32,14.82
+PROD-044,Cultured Sea Salt Butter 8oz,Dairy & Chilled,West Coast DC,8.49,6.15,26,At Risk,1.639,28.0,20,6.79,37.18,63.21,252.45,23.8,9.43
+PROD-044,Cultured Sea Salt Butter 8oz,Dairy & Chilled,West Coast DC,8.49,6.15,26,At Risk,1.639,28.0,25,6.37,39.47,83.68,251.42,8.68,3.45
+PROD-045,Aged Sharp Cheddar Block 8oz,Dairy & Chilled,Pacific NW DC,7.49,5.3,57,Ready,1.639,25.9,0,7.49,25.9,0.0,193.99,56.72,29.24
+PROD-045,Aged Sharp Cheddar Block 8oz,Dairy & Chilled,Pacific NW DC,7.49,5.3,57,Ready,1.639,25.9,10,6.74,30.15,22.61,203.21,43.42,21.36
+PROD-045,Aged Sharp Cheddar Block 8oz,Dairy & Chilled,Pacific NW DC,7.49,5.3,57,Ready,1.639,25.9,15,6.37,32.27,36.14,205.56,34.53,16.8
+PROD-045,Aged Sharp Cheddar Block 8oz,Dairy & Chilled,Pacific NW DC,7.49,5.3,57,Ready,1.639,25.9,20,5.99,34.39,51.59,206.0,23.73,11.52
+PROD-045,Aged Sharp Cheddar Block 8oz,Dairy & Chilled,Pacific NW DC,7.49,5.3,57,Ready,1.639,25.9,25,5.62,36.51,68.27,205.19,11.68,5.69
+PROD-046,Fresh Mozzarella Ball 8oz,Dairy & Chilled,Northeast DC,12.99,8.11,100,Ready,1.639,34.9,0,12.99,34.9,0.0,453.35,170.31,37.57
+PROD-046,Fresh Mozzarella Ball 8oz,Dairy & Chilled,Northeast DC,12.99,8.11,100,Ready,1.639,34.9,10,11.69,40.62,52.81,474.85,145.42,30.62
+PROD-046,Fresh Mozzarella Ball 8oz,Dairy & Chilled,Northeast DC,12.99,8.11,100,Ready,1.639,34.9,15,11.04,43.48,84.79,480.02,127.4,26.54
+PROD-046,Fresh Mozzarella Ball 8oz,Dairy & Chilled,Northeast DC,12.99,8.11,100,Ready,1.639,34.9,20,10.39,46.34,120.48,481.47,105.66,21.94
+PROD-046,Fresh Mozzarella Ball 8oz,Dairy & Chilled,Northeast DC,12.99,8.11,100,Ready,1.639,34.9,25,9.74,49.2,159.9,479.21,80.2,16.74
+PROD-047,2% Reduced Fat Milk Half-Gallon,Dairy & Chilled,Midwest DC,12.49,8.17,44,Low Cover,1.639,33.5,0,12.49,33.5,0.0,418.42,144.72,34.59
+PROD-047,2% Reduced Fat Milk Half-Gallon,Dairy & Chilled,Midwest DC,12.49,8.17,44,Low Cover,1.639,33.5,10,11.24,38.99,48.74,438.25,119.7,27.31
+PROD-047,2% Reduced Fat Milk Half-Gallon,Dairy & Chilled,Midwest DC,12.49,8.17,44,Low Cover,1.639,33.5,15,10.62,41.74,78.05,443.28,102.26,23.07
+PROD-047,2% Reduced Fat Milk Half-Gallon,Dairy & Chilled,Midwest DC,12.49,8.17,44,Low Cover,1.639,33.5,20,9.99,44.48,111.2,444.36,80.95,18.22
+PROD-047,2% Reduced Fat Milk Half-Gallon,Dairy & Chilled,Midwest DC,12.49,8.17,44,Low Cover,1.639,33.5,25,9.37,47.23,147.36,442.55,56.68,12.81
+PROD-048,Probiotic Kefir Strawberry 32oz,Dairy & Chilled,South DC,7.99,5.49,82,Ready,1.639,33.7,0,7.99,33.7,0.0,269.26,84.25,31.29
+PROD-048,Probiotic Kefir Strawberry 32oz,Dairy & Chilled,South DC,7.99,5.49,82,Ready,1.639,33.7,10,7.19,39.22,31.38,281.99,66.67,23.64
+PROD-048,Probiotic Kefir Strawberry 32oz,Dairy & Chilled,South DC,7.99,5.49,82,Ready,1.639,33.7,15,6.79,41.99,50.39,285.11,54.59,19.15
+PROD-048,Probiotic Kefir Strawberry 32oz,Dairy & Chilled,South DC,7.99,5.49,82,Ready,1.639,33.7,20,6.39,44.75,71.6,285.95,40.27,14.08
+PROD-048,Probiotic Kefir Strawberry 32oz,Dairy & Chilled,South DC,7.99,5.49,82,Ready,1.639,33.7,25,5.99,47.51,95.02,284.58,23.75,8.35
+PROD-049,Whipped Cream Cheese Tub 8oz,Dairy & Chilled,West Coast DC,8.49,6.03,26,At Risk,1.639,25.6,0,8.49,25.6,0.0,217.34,62.98,28.98
+PROD-049,Whipped Cream Cheese Tub 8oz,Dairy & Chilled,West Coast DC,8.49,6.03,26,At Risk,1.639,25.6,10,7.64,29.8,25.33,227.67,47.98,21.07
+PROD-049,Whipped Cream Cheese Tub 8oz,Dairy & Chilled,West Coast DC,8.49,6.03,26,At Risk,1.639,25.6,15,7.22,31.89,40.5,230.25,37.95,16.48
+PROD-049,Whipped Cream Cheese Tub 8oz,Dairy & Chilled,West Coast DC,8.49,6.03,26,At Risk,1.639,25.6,20,6.79,33.99,57.78,230.79,25.83,11.19
+PROD-049,Whipped Cream Cheese Tub 8oz,Dairy & Chilled,West Coast DC,8.49,6.03,26,At Risk,1.639,25.6,25,6.37,36.09,76.51,229.89,12.27,5.34
+PROD-050,Crumbled Feta Cheese 6oz,Dairy & Chilled,Pacific NW DC,3.49,2.34,34,At Risk,1.639,25.7,0,3.49,25.7,0.0,89.69,29.56,32.95
+PROD-050,Crumbled Feta Cheese 6oz,Dairy & Chilled,Pacific NW DC,3.49,2.34,34,At Risk,1.639,25.7,10,3.14,29.91,10.47,93.92,23.93,25.48
+PROD-050,Crumbled Feta Cheese 6oz,Dairy & Chilled,Pacific NW DC,3.49,2.34,34,At Risk,1.639,25.7,15,2.97,32.02,16.65,95.1,20.17,21.21
+PROD-050,Crumbled Feta Cheese 6oz,Dairy & Chilled,Pacific NW DC,3.49,2.34,34,At Risk,1.639,25.7,20,2.79,34.12,23.88,95.19,15.35,16.13
+PROD-050,Crumbled Feta Cheese 6oz,Dairy & Chilled,Pacific NW DC,3.49,2.34,34,At Risk,1.639,25.7,25,2.62,36.23,31.52,94.92,10.14,10.69
+PROD-051,Shredded Mexican Blend 8oz,Dairy & Chilled,Northeast DC,5.49,4.06,107,Ready,1.639,28.8,0,5.49,28.8,0.0,158.11,41.18,26.05
+PROD-051,Shredded Mexican Blend 8oz,Dairy & Chilled,Northeast DC,5.49,4.06,107,Ready,1.639,28.8,10,4.94,33.52,18.44,165.59,29.5,17.81
+PROD-051,Shredded Mexican Blend 8oz,Dairy & Chilled,Northeast DC,5.49,4.06,107,Ready,1.639,28.8,15,4.67,35.88,29.42,167.56,21.89,13.06
+PROD-051,Shredded Mexican Blend 8oz,Dairy & Chilled,Northeast DC,5.49,4.06,107,Ready,1.639,28.8,20,4.39,38.24,42.06,167.87,12.62,7.52
+PROD-051,Shredded Mexican Blend 8oz,Dairy & Chilled,Northeast DC,5.49,4.06,107,Ready,1.639,28.8,25,4.12,40.6,55.62,167.27,2.44,1.46
+PROD-052,Organic Half & Half 32oz,Dairy & Chilled,Midwest DC,10.49,7.47,94,Ready,1.639,25.5,0,10.49,25.5,0.0,267.5,77.01,28.79
+PROD-052,Organic Half & Half 32oz,Dairy & Chilled,Midwest DC,10.49,7.47,94,Ready,1.639,25.5,10,9.44,29.68,31.16,280.18,58.47,20.87
+PROD-052,Organic Half & Half 32oz,Dairy & Chilled,Midwest DC,10.49,7.47,94,Ready,1.639,25.5,15,8.92,31.77,49.88,283.39,46.07,16.26
+PROD-052,Organic Half & Half 32oz,Dairy & Chilled,Midwest DC,10.49,7.47,94,Ready,1.639,25.5,20,8.39,33.86,71.11,284.09,31.15,10.97
+PROD-052,Organic Half & Half 32oz,Dairy & Chilled,Midwest DC,10.49,7.47,94,Ready,1.639,25.5,25,7.87,35.95,94.19,282.93,14.38,5.08
+PROD-053,Plain Skyr Icelandic Yogurt 24oz,Dairy & Chilled,South DC,12.99,9.5,101,Ready,1.639,26.5,0,12.99,26.5,0.0,344.24,92.48,26.87
+PROD-053,Plain Skyr Icelandic Yogurt 24oz,Dairy & Chilled,South DC,12.99,9.5,101,Ready,1.639,26.5,10,11.69,30.84,40.09,360.52,67.54,18.73
+PROD-053,Plain Skyr Icelandic Yogurt 24oz,Dairy & Chilled,South DC,12.99,9.5,101,Ready,1.639,26.5,15,11.04,33.02,64.39,364.54,50.85,13.95
+PROD-053,Plain Skyr Icelandic Yogurt 24oz,Dairy & Chilled,South DC,12.99,9.5,101,Ready,1.639,26.5,20,10.39,35.19,91.49,365.62,31.32,8.57
+PROD-053,Plain Skyr Icelandic Yogurt 24oz,Dairy & Chilled,South DC,12.99,9.5,101,Ready,1.639,26.5,25,9.74,37.36,121.42,363.89,8.97,2.46
+PROD-054,Sour Cream All Natural 16oz,Dairy & Chilled,West Coast DC,5.99,4.28,86,Ready,1.639,29.3,0,5.99,29.3,0.0,175.51,50.1,28.55
+PROD-054,Sour Cream All Natural 16oz,Dairy & Chilled,West Coast DC,5.99,4.28,86,Ready,1.639,29.3,10,5.39,34.1,20.46,183.8,37.85,20.59
+PROD-054,Sour Cream All Natural 16oz,Dairy & Chilled,West Coast DC,5.99,4.28,86,Ready,1.639,29.3,15,5.09,36.5,32.85,185.78,29.56,15.91
+PROD-054,Sour Cream All Natural 16oz,Dairy & Chilled,West Coast DC,5.99,4.28,86,Ready,1.639,29.3,20,4.79,38.9,46.68,186.33,19.84,10.65
+PROD-054,Sour Cream All Natural 16oz,Dairy & Chilled,West Coast DC,5.99,4.28,86,Ready,1.639,29.3,25,4.49,41.31,61.97,185.48,8.68,4.68
+PROD-055,Sliced Provolone Deli Pack,Dairy & Chilled,Pacific NW DC,4.99,3.55,125,Ready,1.639,34.0,0,4.99,34.0,0.0,169.66,48.96,28.86
+PROD-055,Sliced Provolone Deli Pack,Dairy & Chilled,Pacific NW DC,4.99,3.55,125,Ready,1.639,34.0,10,4.49,39.57,19.79,177.67,37.2,20.94
+PROD-055,Sliced Provolone Deli Pack,Dairy & Chilled,Pacific NW DC,4.99,3.55,125,Ready,1.639,34.0,15,4.24,42.36,31.77,179.61,29.23,16.27
+PROD-055,Sliced Provolone Deli Pack,Dairy & Chilled,Pacific NW DC,4.99,3.55,125,Ready,1.639,34.0,20,3.99,45.15,45.15,180.15,19.87,11.03
+PROD-055,Sliced Provolone Deli Pack,Dairy & Chilled,Pacific NW DC,4.99,3.55,125,Ready,1.639,34.0,25,3.74,47.93,59.91,179.26,9.11,5.08
+PROD-056,Cottage Cheese Small Curd 16oz,Dairy & Chilled,Northeast DC,7.99,5.73,43,Low Cover,1.639,37.6,0,7.99,37.6,0.0,300.42,84.98,28.29
+PROD-056,Cottage Cheese Small Curd 16oz,Dairy & Chilled,Northeast DC,7.99,5.73,43,Low Cover,1.639,37.6,10,7.19,43.76,35.01,314.63,63.89,20.31
+PROD-056,Cottage Cheese Small Curd 16oz,Dairy & Chilled,Northeast DC,7.99,5.73,43,Low Cover,1.639,37.6,15,6.79,46.84,56.21,318.04,49.65,15.61
+PROD-056,Cottage Cheese Small Curd 16oz,Dairy & Chilled,Northeast DC,7.99,5.73,43,Low Cover,1.639,37.6,20,6.39,49.93,79.89,319.05,32.95,10.33
+PROD-056,Cottage Cheese Small Curd 16oz,Dairy & Chilled,Northeast DC,7.99,5.73,43,Low Cover,1.639,37.6,25,5.99,53.01,106.02,317.53,13.78,4.34
+PROD-057,Parmesan Reggiano Wedge 5oz,Dairy & Chilled,Midwest DC,4.99,3.48,67,Ready,1.639,33.6,0,4.99,33.6,0.0,167.66,50.74,30.26
+PROD-057,Parmesan Reggiano Wedge 5oz,Dairy & Chilled,Midwest DC,4.99,3.48,67,Ready,1.639,33.6,10,4.49,39.11,19.55,175.6,39.5,22.49
+PROD-057,Parmesan Reggiano Wedge 5oz,Dairy & Chilled,Midwest DC,4.99,3.48,67,Ready,1.639,33.6,15,4.24,41.86,31.39,177.49,31.81,17.92
+PROD-057,Parmesan Reggiano Wedge 5oz,Dairy & Chilled,Midwest DC,4.99,3.48,67,Ready,1.639,33.6,20,3.99,44.61,44.61,177.99,22.75,12.78
+PROD-057,Parmesan Reggiano Wedge 5oz,Dairy & Chilled,Midwest DC,4.99,3.48,67,Ready,1.639,33.6,25,3.74,47.37,59.21,177.16,12.32,6.95
+PROD-058,Plant-Based Oat Yogurt 24oz,Dairy & Chilled,South DC,7.49,4.94,34,At Risk,1.639,26.6,0,7.49,26.6,0.0,199.23,67.83,34.05
+PROD-058,Plant-Based Oat Yogurt 24oz,Dairy & Chilled,South DC,7.49,4.94,34,At Risk,1.639,26.6,10,6.74,30.96,23.22,208.67,55.73,26.71
+PROD-058,Plant-Based Oat Yogurt 24oz,Dairy & Chilled,South DC,7.49,4.94,34,At Risk,1.639,26.6,15,6.37,33.14,37.12,211.1,47.39,22.45
+PROD-058,Plant-Based Oat Yogurt 24oz,Dairy & Chilled,South DC,7.49,4.94,34,At Risk,1.639,26.6,20,5.99,35.32,52.98,211.57,37.09,17.53
+PROD-058,Plant-Based Oat Yogurt 24oz,Dairy & Chilled,South DC,7.49,4.94,34,At Risk,1.639,26.6,25,5.62,37.5,70.12,210.75,25.5,12.1
+PROD-059,Heavy Whipping Cream 16oz,Dairy & Chilled,West Coast DC,13.49,9.88,101,Ready,1.639,29.3,0,13.49,29.3,0.0,395.26,105.77,26.76
+PROD-059,Heavy Whipping Cream 16oz,Dairy & Chilled,West Coast DC,13.49,9.88,101,Ready,1.639,29.3,10,12.14,34.1,46.03,413.97,77.07,18.62
+PROD-059,Heavy Whipping Cream 16oz,Dairy & Chilled,West Coast DC,13.49,9.88,101,Ready,1.639,29.3,15,11.47,36.5,73.73,418.66,58.03,13.86
+PROD-059,Heavy Whipping Cream 16oz,Dairy & Chilled,West Coast DC,13.49,9.88,101,Ready,1.639,29.3,20,10.79,38.9,105.03,419.73,35.4,8.43
+PROD-059,Heavy Whipping Cream 16oz,Dairy & Chilled,West Coast DC,13.49,9.88,101,Ready,1.639,29.3,25,10.12,41.31,139.21,418.06,9.91,2.37
+PROD-060,Gouda Aged Cheese Slices 7oz,Dairy & Chilled,Pacific NW DC,10.49,7.45,65,Ready,1.639,27.3,0,10.49,27.3,0.0,286.38,82.99,28.98
+PROD-060,Gouda Aged Cheese Slices 7oz,Dairy & Chilled,Pacific NW DC,10.49,7.45,65,Ready,1.639,27.3,10,9.44,31.77,33.36,299.91,63.22,21.08
+PROD-060,Gouda Aged Cheese Slices 7oz,Dairy & Chilled,Pacific NW DC,10.49,7.45,65,Ready,1.639,27.3,15,8.92,34.01,53.4,303.37,49.99,16.48
+PROD-060,Gouda Aged Cheese Slices 7oz,Dairy & Chilled,Pacific NW DC,10.49,7.45,65,Ready,1.639,27.3,20,8.39,36.25,76.12,304.14,34.08,11.2
+PROD-060,Gouda Aged Cheese Slices 7oz,Dairy & Chilled,Pacific NW DC,10.49,7.45,65,Ready,1.639,27.3,25,7.87,38.49,100.84,302.92,16.17,5.34
+PROD-061,Artisan Sourdough Loaf,Bakery,Northeast DC,5.99,3.7,45,Low Cover,1.398,26.8,0,5.99,26.8,0.0,160.53,61.37,38.23
+PROD-061,Artisan Sourdough Loaf,Bakery,Northeast DC,5.99,3.7,45,Low Cover,1.398,26.8,10,5.39,30.55,18.33,164.66,51.63,31.35
+PROD-061,Artisan Sourdough Loaf,Bakery,Northeast DC,5.99,3.7,45,Low Cover,1.398,26.8,15,5.09,32.42,29.18,165.02,45.06,27.31
+PROD-061,Artisan Sourdough Loaf,Bakery,Northeast DC,5.99,3.7,45,Low Cover,1.398,26.8,20,4.79,34.29,41.15,164.25,37.38,22.76
+PROD-061,Artisan Sourdough Loaf,Bakery,Northeast DC,5.99,3.7,45,Low Cover,1.398,26.8,25,4.49,36.17,54.26,162.4,28.57,17.59
+PROD-062,Multigrain Seeded Boule,Bakery,Midwest DC,5.99,3.59,45,Low Cover,1.398,26.9,0,5.99,26.9,0.0,161.13,64.56,40.07
+PROD-062,Multigrain Seeded Boule,Bakery,Midwest DC,5.99,3.59,45,Low Cover,1.398,26.9,10,5.39,30.66,18.4,165.26,55.19,33.4
+PROD-062,Multigrain Seeded Boule,Bakery,Midwest DC,5.99,3.59,45,Low Cover,1.398,26.9,15,5.09,32.54,29.29,165.63,48.81,29.47
+PROD-062,Multigrain Seeded Boule,Bakery,Midwest DC,5.99,3.59,45,Low Cover,1.398,26.9,20,4.79,34.42,41.3,164.87,41.3,25.05
+PROD-062,Multigrain Seeded Boule,Bakery,Midwest DC,5.99,3.59,45,Low Cover,1.398,26.9,25,4.49,36.3,54.45,162.99,32.67,20.04
+PROD-063,Butter Croissants 4ct,Bakery,South DC,14.99,7.66,78,Ready,1.398,23.6,0,14.99,23.6,0.0,353.76,172.99,48.9
+PROD-063,Butter Croissants 4ct,Bakery,South DC,14.99,7.66,78,Ready,1.398,23.6,10,13.49,26.9,40.35,362.88,156.83,43.22
+PROD-063,Butter Croissants 4ct,Bakery,South DC,14.99,7.66,78,Ready,1.398,23.6,15,12.74,28.55,64.24,363.73,145.03,39.87
+PROD-063,Butter Croissants 4ct,Bakery,South DC,14.99,7.66,78,Ready,1.398,23.6,20,11.99,30.2,90.6,362.1,130.77,36.11
+PROD-063,Butter Croissants 4ct,Bakery,South DC,14.99,7.66,78,Ready,1.398,23.6,25,11.24,31.85,119.44,357.99,114.02,31.85
+PROD-064,Cinnamon Raisin Bagels 6ct,Bakery,West Coast DC,13.49,8.52,123,Ready,1.398,32.7,0,13.49,32.7,0.0,441.12,162.52,36.84
+PROD-064,Cinnamon Raisin Bagels 6ct,Bakery,West Coast DC,13.49,8.52,123,Ready,1.398,32.7,10,12.14,37.27,50.31,452.46,134.92,29.82
+PROD-064,Cinnamon Raisin Bagels 6ct,Bakery,West Coast DC,13.49,8.52,123,Ready,1.398,32.7,15,11.47,39.56,79.91,453.75,116.7,25.72
+PROD-064,Cinnamon Raisin Bagels 6ct,Bakery,West Coast DC,13.49,8.52,123,Ready,1.398,32.7,20,10.79,41.84,112.97,451.45,94.98,21.04
+PROD-064,Cinnamon Raisin Bagels 6ct,Bakery,West Coast DC,13.49,8.52,123,Ready,1.398,32.7,25,10.12,44.13,148.72,446.6,70.61,15.81
+PROD-065,Brioche Hamburger Buns 6ct,Bakery,Pacific NW DC,14.49,7.03,48,Low Cover,1.398,33.4,0,14.49,33.4,0.0,483.97,249.16,51.48
+PROD-065,Brioche Hamburger Buns 6ct,Bakery,Pacific NW DC,14.49,7.03,48,Low Cover,1.398,33.4,10,13.04,38.07,55.2,496.43,228.8,46.09
+PROD-065,Brioche Hamburger Buns 6ct,Bakery,Pacific NW DC,14.49,7.03,48,Low Cover,1.398,33.4,15,12.32,40.4,87.67,497.73,213.72,42.94
+PROD-065,Brioche Hamburger Buns 6ct,Bakery,Pacific NW DC,14.49,7.03,48,Low Cover,1.398,33.4,20,11.59,42.74,123.95,495.36,194.89,39.34
+PROD-065,Brioche Hamburger Buns 6ct,Bakery,Pacific NW DC,14.49,7.03,48,Low Cover,1.398,33.4,25,10.87,45.07,163.15,489.91,173.07,35.33
+PROD-066,French Baguette Crispy,Bakery,Northeast DC,14.49,8.89,58,Ready,1.398,33.1,0,14.49,33.1,0.0,479.62,185.36,38.65
+PROD-066,French Baguette Crispy,Bakery,Northeast DC,14.49,8.89,58,Ready,1.398,33.1,10,13.04,37.73,54.71,492.0,156.58,31.83
+PROD-066,French Baguette Crispy,Bakery,Northeast DC,14.49,8.89,58,Ready,1.398,33.1,15,12.32,40.04,86.89,493.29,137.34,27.84
+PROD-066,French Baguette Crispy,Bakery,Northeast DC,14.49,8.89,58,Ready,1.398,33.1,20,11.59,42.35,122.82,490.84,114.34,23.3
+PROD-066,French Baguette Crispy,Bakery,Northeast DC,14.49,8.89,58,Ready,1.398,33.1,25,10.87,44.67,161.71,485.56,88.45,18.22
+PROD-067,Blueberry Muffins Bakery 4ct,Bakery,Midwest DC,8.49,4.26,49,Low Cover,1.398,27.0,0,8.49,27.0,0.0,229.23,114.21,49.82
+PROD-067,Blueberry Muffins Bakery 4ct,Bakery,Midwest DC,8.49,4.26,49,Low Cover,1.398,27.0,10,7.64,30.77,26.15,235.08,104.0,44.24
+PROD-067,Blueberry Muffins Bakery 4ct,Bakery,Midwest DC,8.49,4.26,49,Low Cover,1.398,27.0,15,7.22,32.66,41.48,235.81,96.67,41.0
+PROD-067,Blueberry Muffins Bakery 4ct,Bakery,Midwest DC,8.49,4.26,49,Low Cover,1.398,27.0,20,6.79,34.55,58.73,234.59,87.41,37.26
+PROD-067,Blueberry Muffins Bakery 4ct,Bakery,Midwest DC,8.49,4.26,49,Low Cover,1.398,27.0,25,6.37,36.44,77.25,232.12,76.89,33.12
+PROD-068,Everything Sourdough Bagels 6ct,Bakery,South DC,13.49,7.82,90,Ready,1.398,28.2,0,13.49,28.2,0.0,380.42,159.89,42.03
+PROD-068,Everything Sourdough Bagels 6ct,Bakery,South DC,13.49,7.82,90,Ready,1.398,28.2,10,12.14,32.14,43.39,390.18,138.84,35.58
+PROD-068,Everything Sourdough Bagels 6ct,Bakery,South DC,13.49,7.82,90,Ready,1.398,28.2,15,11.47,34.11,68.9,391.24,124.5,31.82
+PROD-068,Everything Sourdough Bagels 6ct,Bakery,South DC,13.49,7.82,90,Ready,1.398,28.2,20,10.79,36.08,97.42,389.3,107.16,27.53
+PROD-068,Everything Sourdough Bagels 6ct,Bakery,South DC,13.49,7.82,90,Ready,1.398,28.2,25,10.12,38.06,128.26,385.17,87.54,22.73
+PROD-069,Rosemary Olive Oil Focaccia,Bakery,West Coast DC,14.99,7.37,110,Ready,1.398,26.9,0,14.99,26.9,0.0,403.23,204.98,50.83
+PROD-069,Rosemary Olive Oil Focaccia,Bakery,West Coast DC,14.99,7.37,110,Ready,1.398,26.9,10,13.49,30.66,45.99,413.6,187.64,45.37
+PROD-069,Rosemary Olive Oil Focaccia,Bakery,West Coast DC,14.99,7.37,110,Ready,1.398,26.9,15,12.74,32.54,73.22,414.56,174.74,42.15
+PROD-069,Rosemary Olive Oil Focaccia,Bakery,West Coast DC,14.99,7.37,110,Ready,1.398,26.9,20,11.99,34.42,103.26,412.7,159.02,38.53
+PROD-069,Rosemary Olive Oil Focaccia,Bakery,West Coast DC,14.99,7.37,110,Ready,1.398,26.9,25,11.24,36.3,136.12,408.01,140.48,34.43
+PROD-070,Chocolate Chip Cookies 12ct,Bakery,Pacific NW DC,12.99,7.43,41,Low Cover,1.398,28.4,0,12.99,28.4,0.0,368.92,157.9,42.8
+PROD-070,Chocolate Chip Cookies 12ct,Bakery,Pacific NW DC,12.99,7.43,41,Low Cover,1.398,28.4,10,11.69,32.37,42.08,378.41,137.9,36.44
+PROD-070,Chocolate Chip Cookies 12ct,Bakery,Pacific NW DC,12.99,7.43,41,Low Cover,1.398,28.4,15,11.04,34.36,67.0,379.33,124.04,32.7
+PROD-070,Chocolate Chip Cookies 12ct,Bakery,Pacific NW DC,12.99,7.43,41,Low Cover,1.398,28.4,20,10.39,36.34,94.48,377.57,107.57,28.49
+PROD-070,Chocolate Chip Cookies 12ct,Bakery,Pacific NW DC,12.99,7.43,41,Low Cover,1.398,28.4,25,9.74,38.33,124.57,373.33,88.54,23.72
+PROD-071,Whole Wheat Sandwich Loaf,Bakery,Northeast DC,14.99,9.22,95,Ready,1.398,28.0,0,14.99,28.0,0.0,419.72,161.56,38.49
+PROD-071,Whole Wheat Sandwich Loaf,Bakery,Northeast DC,14.99,9.22,95,Ready,1.398,28.0,10,13.49,31.91,47.87,430.47,136.26,31.65
+PROD-071,Whole Wheat Sandwich Loaf,Bakery,Northeast DC,14.99,9.22,95,Ready,1.398,28.0,15,12.74,33.87,76.21,431.5,119.22,27.63
+PROD-071,Whole Wheat Sandwich Loaf,Bakery,Northeast DC,14.99,9.22,95,Ready,1.398,28.0,20,11.99,35.83,107.49,429.6,99.25,23.1
+PROD-071,Whole Wheat Sandwich Loaf,Bakery,Northeast DC,14.99,9.22,95,Ready,1.398,28.0,25,11.24,37.79,141.71,424.76,76.34,17.97
+PROD-072,Cinnamon Swirl Coffee Cake,Bakery,Midwest DC,6.49,3.55,119,Ready,1.398,25.6,0,6.49,25.6,0.0,166.14,75.26,45.3
+PROD-072,Cinnamon Swirl Coffee Cake,Bakery,Midwest DC,6.49,3.55,119,Ready,1.398,25.6,10,5.84,29.18,18.97,170.41,66.82,39.21
+PROD-072,Cinnamon Swirl Coffee Cake,Bakery,Midwest DC,6.49,3.55,119,Ready,1.398,25.6,15,5.52,30.97,30.04,170.95,61.01,35.69
+PROD-072,Cinnamon Swirl Coffee Cake,Bakery,Midwest DC,6.49,3.55,119,Ready,1.398,25.6,20,5.19,32.76,42.59,170.02,53.73,31.6
+PROD-072,Cinnamon Swirl Coffee Cake,Bakery,Midwest DC,6.49,3.55,119,Ready,1.398,25.6,25,4.87,34.55,55.97,168.26,45.61,27.1
+PROD-073,Rustic Ciabatta Rolls 6ct,Bakery,South DC,9.99,6.3,70,Ready,1.398,36.3,0,9.99,36.3,0.0,362.64,133.95,36.94
+PROD-073,Rustic Ciabatta Rolls 6ct,Bakery,South DC,9.99,6.3,70,Ready,1.398,36.3,10,8.99,41.37,41.37,371.92,111.29,29.92
+PROD-073,Rustic Ciabatta Rolls 6ct,Bakery,South DC,9.99,6.3,70,Ready,1.398,36.3,15,8.49,43.91,65.86,372.8,96.16,25.8
+PROD-073,Rustic Ciabatta Rolls 6ct,Bakery,South DC,9.99,6.3,70,Ready,1.398,36.3,20,7.99,46.45,92.9,371.14,78.5,21.15
+PROD-073,Rustic Ciabatta Rolls 6ct,Bakery,South DC,9.99,6.3,70,Ready,1.398,36.3,25,7.49,48.99,122.48,366.94,58.3,15.89
+PROD-074,Lemon Poppyseed Loaf Cake,Bakery,West Coast DC,10.49,6.62,108,Ready,1.398,33.8,0,10.49,33.8,0.0,354.56,130.81,36.89
+PROD-074,Lemon Poppyseed Loaf Cake,Bakery,West Coast DC,10.49,6.62,108,Ready,1.398,33.8,10,9.44,38.53,40.46,363.72,108.65,29.87
+PROD-074,Lemon Poppyseed Loaf Cake,Bakery,West Coast DC,10.49,6.62,108,Ready,1.398,33.8,15,8.92,40.89,64.2,364.74,94.05,25.78
+PROD-074,Lemon Poppyseed Loaf Cake,Bakery,West Coast DC,10.49,6.62,108,Ready,1.398,33.8,20,8.39,43.25,90.82,362.87,76.55,21.1
+PROD-074,Lemon Poppyseed Loaf Cake,Bakery,West Coast DC,10.49,6.62,108,Ready,1.398,33.8,25,7.87,45.61,119.5,358.95,57.01,15.88
+PROD-075,Pita Pocket Bread 6ct,Bakery,Pacific NW DC,9.49,5.97,77,Ready,1.398,38.7,0,9.49,38.7,0.0,367.26,136.22,37.09
+PROD-075,Pita Pocket Bread 6ct,Bakery,Pacific NW DC,9.49,5.97,77,Ready,1.398,38.7,10,8.54,44.11,41.9,376.7,113.36,30.09
+PROD-075,Pita Pocket Bread 6ct,Bakery,Pacific NW DC,9.49,5.97,77,Ready,1.398,38.7,15,8.07,46.82,66.48,377.84,98.32,26.02
+PROD-075,Pita Pocket Bread 6ct,Bakery,Pacific NW DC,9.49,5.97,77,Ready,1.398,38.7,20,7.59,49.52,94.09,375.86,80.22,21.34
+PROD-075,Pita Pocket Bread 6ct,Bakery,Pacific NW DC,9.49,5.97,77,Ready,1.398,38.7,25,7.12,52.23,123.79,371.88,60.06,16.15
+PROD-076,Gluten-Free Multiseed Bread,Bakery,Northeast DC,3.49,2.01,29,At Risk,1.398,29.2,0,3.49,29.2,0.0,101.91,43.22,42.41
+PROD-076,Gluten-Free Multiseed Bread,Bakery,Northeast DC,3.49,2.01,29,At Risk,1.398,29.2,10,3.14,33.28,11.65,104.5,37.61,35.99
+PROD-076,Gluten-Free Multiseed Bread,Bakery,Northeast DC,3.49,2.01,29,At Risk,1.398,29.2,15,2.97,35.32,18.37,104.9,33.91,32.32
+PROD-076,Gluten-Free Multiseed Bread,Bakery,Northeast DC,3.49,2.01,29,At Risk,1.398,29.2,20,2.79,37.36,26.15,104.23,29.14,27.96
+PROD-076,Gluten-Free Multiseed Bread,Bakery,Northeast DC,3.49,2.01,29,At Risk,1.398,29.2,25,2.62,39.41,34.29,103.25,24.04,23.28
+PROD-077,Apple Turnover Pastries 4ct,Bakery,Midwest DC,14.49,7.93,92,Ready,1.398,28.2,0,14.49,28.2,0.0,408.62,184.99,45.27
+PROD-077,Apple Turnover Pastries 4ct,Bakery,Midwest DC,14.49,7.93,92,Ready,1.398,28.2,10,13.04,32.14,46.6,419.11,164.24,39.19
+PROD-077,Apple Turnover Pastries 4ct,Bakery,Midwest DC,14.49,7.93,92,Ready,1.398,28.2,15,12.32,34.11,74.02,420.24,149.74,35.63
+PROD-077,Apple Turnover Pastries 4ct,Bakery,Midwest DC,14.49,7.93,92,Ready,1.398,28.2,20,11.59,36.08,104.63,418.17,132.05,31.58
+PROD-077,Apple Turnover Pastries 4ct,Bakery,Midwest DC,14.49,7.93,92,Ready,1.398,28.2,25,10.87,38.06,137.78,413.71,111.9,27.05
+PROD-078,Garlic Naan Flatbread 4ct,Bakery,South DC,3.49,2.0,71,Ready,1.398,28.1,0,3.49,28.1,0.0,98.07,41.87,42.69
+PROD-078,Garlic Naan Flatbread 4ct,Bakery,South DC,3.49,2.0,71,Ready,1.398,28.1,10,3.14,32.03,11.21,100.57,36.51,36.31
+PROD-078,Garlic Naan Flatbread 4ct,Bakery,South DC,3.49,2.0,71,Ready,1.398,28.1,15,2.97,33.99,17.67,100.95,32.97,32.66
+PROD-078,Garlic Naan Flatbread 4ct,Bakery,South DC,3.49,2.0,71,Ready,1.398,28.1,20,2.79,35.96,25.17,100.33,28.41,28.32
+PROD-078,Garlic Naan Flatbread 4ct,Bakery,South DC,3.49,2.0,71,Ready,1.398,28.1,25,2.62,37.92,32.99,99.35,23.51,23.66
+PROD-079,Oatmeal Walnut Cookies 10ct,Bakery,West Coast DC,9.99,4.9,98,Ready,1.398,28.5,0,9.99,28.5,0.0,284.72,145.06,50.95
+PROD-079,Oatmeal Walnut Cookies 10ct,Bakery,West Coast DC,9.99,4.9,98,Ready,1.398,28.5,10,8.99,32.48,32.48,292.0,132.84,45.49
+PROD-079,Oatmeal Walnut Cookies 10ct,Bakery,West Coast DC,9.99,4.9,98,Ready,1.398,28.5,15,8.49,34.48,51.72,292.74,123.78,42.29
+PROD-079,Oatmeal Walnut Cookies 10ct,Bakery,West Coast DC,9.99,4.9,98,Ready,1.398,28.5,20,7.99,36.47,72.94,291.4,112.69,38.67
+PROD-079,Oatmeal Walnut Cookies 10ct,Bakery,West Coast DC,9.99,4.9,98,Ready,1.398,28.5,25,7.49,38.46,96.15,288.07,99.61,34.58
+PROD-080,English Muffins Original 6ct,Bakery,Pacific NW DC,5.99,3.6,70,Ready,1.398,28.4,0,5.99,28.4,0.0,170.12,67.88,39.9
+PROD-080,English Muffins Original 6ct,Bakery,Pacific NW DC,5.99,3.6,70,Ready,1.398,28.4,10,5.39,32.37,19.42,174.47,57.94,33.21
+PROD-080,English Muffins Original 6ct,Bakery,Pacific NW DC,5.99,3.6,70,Ready,1.398,28.4,15,5.09,34.36,30.92,174.89,51.2,29.27
+PROD-080,English Muffins Original 6ct,Bakery,Pacific NW DC,5.99,3.6,70,Ready,1.398,28.4,20,4.79,36.34,43.61,174.07,43.24,24.84
+PROD-080,English Muffins Original 6ct,Bakery,Pacific NW DC,5.99,3.6,70,Ready,1.398,28.4,25,4.49,38.33,57.49,172.1,34.11,19.82
+PROD-081,Organic Marinara Sauce 24oz,Pantry,Northeast DC,9.99,6.5,101,Ready,1.4,26.9,0,9.99,26.9,0.0,268.73,93.88,34.93
+PROD-081,Organic Marinara Sauce 24oz,Pantry,Northeast DC,9.99,6.5,101,Ready,1.4,26.9,10,8.99,30.67,30.67,275.72,76.37,27.7
+PROD-081,Organic Marinara Sauce 24oz,Pantry,Northeast DC,9.99,6.5,101,Ready,1.4,26.9,15,8.49,32.55,48.82,276.35,64.77,23.44
+PROD-081,Organic Marinara Sauce 24oz,Pantry,Northeast DC,9.99,6.5,101,Ready,1.4,26.9,20,7.99,34.43,68.86,275.1,51.3,18.65
+PROD-081,Organic Marinara Sauce 24oz,Pantry,Northeast DC,9.99,6.5,101,Ready,1.4,26.9,25,7.49,36.31,90.78,271.96,35.95,13.22
+PROD-082,Bronze-Cut Spaghetti 16oz,Pantry,Midwest DC,20.49,14.52,121,Ready,1.4,33.9,0,20.49,33.9,0.0,694.61,202.38,29.14
+PROD-082,Bronze-Cut Spaghetti 16oz,Pantry,Midwest DC,20.49,14.52,121,Ready,1.4,33.9,10,18.44,38.65,79.23,712.71,151.51,21.26
+PROD-082,Bronze-Cut Spaghetti 16oz,Pantry,Midwest DC,20.49,14.52,121,Ready,1.4,33.9,15,17.42,41.02,125.93,714.57,118.96,16.65
+PROD-082,Bronze-Cut Spaghetti 16oz,Pantry,Midwest DC,20.49,14.52,121,Ready,1.4,33.9,20,16.39,43.39,177.9,711.16,81.14,11.41
+PROD-082,Bronze-Cut Spaghetti 16oz,Pantry,Midwest DC,20.49,14.52,121,Ready,1.4,33.9,25,15.37,45.77,234.34,703.48,38.9,5.53
+PROD-083,Extra Virgin Olive Oil 500ml,Pantry,South DC,14.49,10.15,41,Low Cover,1.4,32.9,0,14.49,32.9,0.0,476.72,142.79,29.95
+PROD-083,Extra Virgin Olive Oil 500ml,Pantry,South DC,14.49,10.15,41,Low Cover,1.4,32.9,10,13.04,37.51,54.39,489.13,108.4,22.16
+PROD-083,Extra Virgin Olive Oil 500ml,Pantry,South DC,14.49,10.15,41,Low Cover,1.4,32.9,15,12.32,39.81,86.39,490.46,86.39,17.61
+PROD-083,Extra Virgin Olive Oil 500ml,Pantry,South DC,14.49,10.15,41,Low Cover,1.4,32.9,20,11.59,42.11,122.12,488.05,60.64,12.42
+PROD-083,Extra Virgin Olive Oil 500ml,Pantry,South DC,14.49,10.15,41,Low Cover,1.4,32.9,25,10.87,44.41,160.76,482.74,31.98,6.62
+PROD-084,Fire-Roasted Salsa Medium 16oz,Pantry,West Coast DC,6.99,4.84,104,Ready,1.4,33.7,0,6.99,33.7,0.0,235.56,72.46,30.76
+PROD-084,Fire-Roasted Salsa Medium 16oz,Pantry,West Coast DC,6.99,4.84,104,Ready,1.4,33.7,10,6.29,38.42,26.89,241.66,55.71,23.05
+PROD-084,Fire-Roasted Salsa Medium 16oz,Pantry,West Coast DC,6.99,4.84,104,Ready,1.4,33.7,15,5.94,40.78,42.82,242.23,44.86,18.52
+PROD-084,Fire-Roasted Salsa Medium 16oz,Pantry,West Coast DC,6.99,4.84,104,Ready,1.4,33.7,20,5.59,43.14,60.4,241.15,32.36,13.42
+PROD-084,Fire-Roasted Salsa Medium 16oz,Pantry,West Coast DC,6.99,4.84,104,Ready,1.4,33.7,25,5.24,45.5,79.62,238.42,18.2,7.63
+PROD-085,Jasmine White Rice 2lb,Pantry,Pacific NW DC,8.49,5.06,64,Ready,1.4,25.4,0,8.49,25.4,0.0,215.65,87.12,40.4
+PROD-085,Jasmine White Rice 2lb,Pantry,Pacific NW DC,8.49,5.06,64,Ready,1.4,25.4,10,7.64,28.96,24.62,221.25,74.72,33.77
+PROD-085,Jasmine White Rice 2lb,Pantry,Pacific NW DC,8.49,5.06,64,Ready,1.4,25.4,15,7.22,30.73,39.03,221.87,66.38,29.92
+PROD-085,Jasmine White Rice 2lb,Pantry,Pacific NW DC,8.49,5.06,64,Ready,1.4,25.4,20,6.79,32.51,55.27,220.74,56.24,25.48
+PROD-085,Jasmine White Rice 2lb,Pantry,Pacific NW DC,8.49,5.06,64,Ready,1.4,25.4,25,6.37,34.29,72.69,218.43,44.92,20.57
+PROD-086,Rolled Old-Fashioned Oats 32oz,Pantry,Northeast DC,9.49,6.2,27,At Risk,1.4,27.0,0,9.49,27.0,0.0,256.23,88.83,34.67
+PROD-086,Rolled Old-Fashioned Oats 32oz,Pantry,Northeast DC,9.49,6.2,27,At Risk,1.4,27.0,10,8.54,30.78,29.24,262.86,72.03,27.4
+PROD-086,Rolled Old-Fashioned Oats 32oz,Pantry,Northeast DC,9.49,6.2,27,At Risk,1.4,27.0,15,8.07,32.67,46.39,263.65,61.09,23.17
+PROD-086,Rolled Old-Fashioned Oats 32oz,Pantry,Northeast DC,9.49,6.2,27,At Risk,1.4,27.0,20,7.59,34.56,65.66,262.31,48.04,18.31
+PROD-086,Rolled Old-Fashioned Oats 32oz,Pantry,Northeast DC,9.49,6.2,27,At Risk,1.4,27.0,25,7.12,36.45,86.39,259.52,33.53,12.92
+PROD-087,Creamy Peanut Butter Natural 16oz,Pantry,Midwest DC,12.99,8.19,112,Ready,1.4,25.4,0,12.99,25.4,0.0,329.95,121.92,36.95
+PROD-087,Creamy Peanut Butter Natural 16oz,Pantry,Midwest DC,12.99,8.19,112,Ready,1.4,25.4,10,11.69,28.96,37.65,338.54,101.36,29.94
+PROD-087,Creamy Peanut Butter Natural 16oz,Pantry,Midwest DC,12.99,8.19,112,Ready,1.4,25.4,15,11.04,30.73,59.92,339.26,87.58,25.82
+PROD-087,Creamy Peanut Butter Natural 16oz,Pantry,Midwest DC,12.99,8.19,112,Ready,1.4,25.4,20,10.39,32.51,84.53,337.78,71.52,21.17
+PROD-087,Creamy Peanut Butter Natural 16oz,Pantry,Midwest DC,12.99,8.19,112,Ready,1.4,25.4,25,9.74,34.29,111.44,333.98,53.15,15.91
+PROD-088,Wildflower Raw Honey 12oz,Pantry,South DC,21.49,13.39,42,Low Cover,1.4,25.6,0,21.49,25.6,0.0,550.14,207.36,37.69
+PROD-088,Wildflower Raw Honey 12oz,Pantry,South DC,21.49,13.39,42,Low Cover,1.4,25.6,10,19.34,29.18,62.74,564.34,173.62,30.77
+PROD-088,Wildflower Raw Honey 12oz,Pantry,South DC,21.49,13.39,42,Low Cover,1.4,25.6,15,18.27,30.98,99.76,566.0,151.18,26.71
+PROD-088,Wildflower Raw Honey 12oz,Pantry,South DC,21.49,13.39,42,Low Cover,1.4,25.6,20,17.19,32.77,140.91,563.32,124.53,22.11
+PROD-088,Wildflower Raw Honey 12oz,Pantry,South DC,21.49,13.39,42,Low Cover,1.4,25.6,25,16.12,34.56,185.59,557.11,94.35,16.94
+PROD-089,San Marzano Crushed Tomatoes 28oz,Pantry,West Coast DC,13.49,7.93,86,Ready,1.4,25.5,0,13.49,25.5,0.0,344.0,141.78,41.22
+PROD-089,San Marzano Crushed Tomatoes 28oz,Pantry,West Coast DC,13.49,7.93,86,Ready,1.4,25.5,10,12.14,29.07,39.24,352.91,122.38,34.68
+PROD-089,San Marzano Crushed Tomatoes 28oz,Pantry,West Coast DC,13.49,7.93,86,Ready,1.4,25.5,15,11.47,30.86,62.34,353.96,109.24,30.86
+PROD-089,San Marzano Crushed Tomatoes 28oz,Pantry,West Coast DC,13.49,7.93,86,Ready,1.4,25.5,20,10.79,32.64,88.13,352.19,93.35,26.51
+PROD-089,San Marzano Crushed Tomatoes 28oz,Pantry,West Coast DC,13.49,7.93,86,Ready,1.4,25.5,25,10.12,34.43,116.03,348.43,75.4,21.64
+PROD-090,Organic Black Beans 15oz,Pantry,Pacific NW DC,4.49,2.67,89,Ready,1.4,25.5,0,4.49,25.5,0.0,114.5,46.41,40.53
+PROD-090,Organic Black Beans 15oz,Pantry,Pacific NW DC,4.49,2.67,89,Ready,1.4,25.5,10,4.04,29.07,13.08,117.44,39.83,33.91
+PROD-090,Organic Black Beans 15oz,Pantry,Pacific NW DC,4.49,2.67,89,Ready,1.4,25.5,15,3.82,30.86,20.68,117.89,35.49,30.1
+PROD-090,Organic Black Beans 15oz,Pantry,Pacific NW DC,4.49,2.67,89,Ready,1.4,25.5,20,3.59,32.64,29.38,117.18,30.03,25.63
+PROD-090,Organic Black Beans 15oz,Pantry,Pacific NW DC,4.49,2.67,89,Ready,1.4,25.5,25,3.37,34.43,38.56,116.03,24.1,20.77
+PROD-091,Low-Sodium Chicken Broth 32oz,Pantry,Northeast DC,16.49,11.12,46,Low Cover,1.4,34.0,0,16.49,34.0,0.0,560.66,182.58,32.57
+PROD-091,Low-Sodium Chicken Broth 32oz,Pantry,Northeast DC,16.49,11.12,46,Low Cover,1.4,34.0,10,14.84,38.76,63.95,575.2,144.19,25.07
+PROD-091,Low-Sodium Chicken Broth 32oz,Pantry,Northeast DC,16.49,11.12,46,Low Cover,1.4,34.0,15,14.02,41.14,101.62,576.78,119.31,20.68
+PROD-091,Low-Sodium Chicken Broth 32oz,Pantry,Northeast DC,16.49,11.12,46,Low Cover,1.4,34.0,20,13.19,43.52,143.62,574.03,90.09,15.69
+PROD-091,Low-Sodium Chicken Broth 32oz,Pantry,Northeast DC,16.49,11.12,46,Low Cover,1.4,34.0,25,12.37,45.9,189.11,567.78,57.38,10.11
+PROD-092,Quinoa Tri-Color Grain 16oz,Pantry,Midwest DC,14.99,10.25,16,At Risk,1.4,33.1,0,14.99,33.1,0.0,496.17,156.89,31.62
+PROD-092,Quinoa Tri-Color Grain 16oz,Pantry,Midwest DC,14.99,10.25,16,At Risk,1.4,33.1,10,13.49,37.73,56.59,508.98,122.25,24.02
+PROD-092,Quinoa Tri-Color Grain 16oz,Pantry,Midwest DC,14.99,10.25,16,At Risk,1.4,33.1,15,12.74,40.05,90.11,510.24,99.72,19.54
+PROD-092,Quinoa Tri-Color Grain 16oz,Pantry,Midwest DC,14.99,10.25,16,At Risk,1.4,33.1,20,11.99,42.37,127.11,508.02,73.72,14.51
+PROD-092,Quinoa Tri-Color Grain 16oz,Pantry,Midwest DC,14.99,10.25,16,At Risk,1.4,33.1,25,11.24,44.69,167.59,502.32,44.24,8.81
+PROD-093,Maple Syrup Grade A 12oz,Pantry,South DC,14.99,9.66,79,Ready,1.4,32.2,0,14.99,32.2,0.0,482.68,171.63,35.56
+PROD-093,Maple Syrup Grade A 12oz,Pantry,South DC,14.99,9.66,79,Ready,1.4,32.2,10,13.49,36.71,55.06,495.22,140.6,28.39
+PROD-093,Maple Syrup Grade A 12oz,Pantry,South DC,14.99,9.66,79,Ready,1.4,32.2,15,12.74,38.96,87.66,496.35,120.0,24.18
+PROD-093,Maple Syrup Grade A 12oz,Pantry,South DC,14.99,9.66,79,Ready,1.4,32.2,20,11.99,41.22,123.66,494.23,96.04,19.43
+PROD-093,Maple Syrup Grade A 12oz,Pantry,South DC,14.99,9.66,79,Ready,1.4,32.2,25,11.24,43.47,163.01,488.6,68.68,14.06
+PROD-094,Almond Flour Blanched 16oz,Pantry,West Coast DC,7.49,5.23,42,Low Cover,1.4,24.0,0,7.49,24.0,0.0,179.76,54.24,30.17
+PROD-094,Almond Flour Blanched 16oz,Pantry,West Coast DC,7.49,5.23,42,Low Cover,1.4,24.0,10,6.74,27.36,20.52,184.41,41.31,22.4
+PROD-094,Almond Flour Blanched 16oz,Pantry,West Coast DC,7.49,5.23,42,Low Cover,1.4,24.0,15,6.37,29.04,32.52,184.98,33.11,17.9
+PROD-094,Almond Flour Blanched 16oz,Pantry,West Coast DC,7.49,5.23,42,Low Cover,1.4,24.0,20,5.99,30.72,46.08,184.01,23.35,12.69
+PROD-094,Almond Flour Blanched 16oz,Pantry,West Coast DC,7.49,5.23,42,Low Cover,1.4,24.0,25,5.62,32.4,60.59,182.09,12.64,6.94
+PROD-095,Balsamic Vinegar Modena 250ml,Pantry,Pacific NW DC,10.99,7.74,87,Ready,1.4,23.2,0,10.99,23.2,0.0,254.97,75.4,29.57
+PROD-095,Balsamic Vinegar Modena 250ml,Pantry,Pacific NW DC,10.99,7.74,87,Ready,1.4,23.2,10,9.89,26.45,29.09,261.59,56.87,21.74
+PROD-095,Balsamic Vinegar Modena 250ml,Pantry,Pacific NW DC,10.99,7.74,87,Ready,1.4,23.2,15,9.34,28.07,46.32,262.17,44.91,17.13
+PROD-095,Balsamic Vinegar Modena 250ml,Pantry,Pacific NW DC,10.99,7.74,87,Ready,1.4,23.2,20,8.79,29.7,65.34,261.06,31.18,11.95
+PROD-095,Balsamic Vinegar Modena 250ml,Pantry,Pacific NW DC,10.99,7.74,87,Ready,1.4,23.2,25,8.24,31.32,86.13,258.08,15.66,6.07
+PROD-096,Chunk Light Tuna in Water 4pk,Pantry,Northeast DC,8.49,5.32,75,Ready,1.4,24.7,0,8.49,24.7,0.0,209.7,78.3,37.34
+PROD-096,Chunk Light Tuna in Water 4pk,Pantry,Northeast DC,8.49,5.32,75,Ready,1.4,24.7,10,7.64,28.16,23.94,215.14,65.33,30.37
+PROD-096,Chunk Light Tuna in Water 4pk,Pantry,Northeast DC,8.49,5.32,75,Ready,1.4,24.7,15,7.22,29.89,37.96,215.81,56.79,26.32
+PROD-096,Chunk Light Tuna in Water 4pk,Pantry,Northeast DC,8.49,5.32,75,Ready,1.4,24.7,20,6.79,31.62,53.75,214.7,46.48,21.65
+PROD-096,Chunk Light Tuna in Water 4pk,Pantry,Northeast DC,8.49,5.32,75,Ready,1.4,24.7,25,6.37,33.34,70.68,212.38,35.01,16.48
+PROD-097,Coconut Milk Unsweetened 13.5oz,Pantry,Midwest DC,7.99,5.1,122,Ready,1.4,24.7,0,7.99,24.7,0.0,197.35,71.38,36.17
+PROD-097,Coconut Milk Unsweetened 13.5oz,Pantry,Midwest DC,7.99,5.1,122,Ready,1.4,24.7,10,7.19,28.16,22.53,202.47,58.85,29.07
+PROD-097,Coconut Milk Unsweetened 13.5oz,Pantry,Midwest DC,7.99,5.1,122,Ready,1.4,24.7,15,6.79,29.89,35.87,202.95,50.51,24.89
+PROD-097,Coconut Milk Unsweetened 13.5oz,Pantry,Midwest DC,7.99,5.1,122,Ready,1.4,24.7,20,6.39,31.62,50.59,202.05,40.79,20.19
+PROD-097,Coconut Milk Unsweetened 13.5oz,Pantry,Midwest DC,7.99,5.1,122,Ready,1.4,24.7,25,5.99,33.34,66.68,199.71,29.67,14.86
+PROD-098,Spicy Chili Crisp Jar 7oz,Pantry,South DC,10.49,7.3,118,Ready,1.4,24.2,0,10.49,24.2,0.0,253.86,77.2,30.41
+PROD-098,Spicy Chili Crisp Jar 7oz,Pantry,South DC,10.49,7.3,118,Ready,1.4,24.2,10,9.44,27.59,28.97,260.45,59.04,22.67
+PROD-098,Spicy Chili Crisp Jar 7oz,Pantry,South DC,10.49,7.3,118,Ready,1.4,24.2,15,8.92,29.28,45.97,261.18,47.43,18.16
+PROD-098,Spicy Chili Crisp Jar 7oz,Pantry,South DC,10.49,7.3,118,Ready,1.4,24.2,20,8.39,30.98,65.06,259.92,33.77,12.99
+PROD-098,Spicy Chili Crisp Jar 7oz,Pantry,South DC,10.49,7.3,118,Ready,1.4,24.2,25,7.87,32.67,85.6,257.11,18.62,7.24
+PROD-099,Penne Rigate Whole Wheat 16oz,Pantry,West Coast DC,20.49,13.09,58,Ready,1.4,24.4,0,20.49,24.4,0.0,499.96,180.56,36.12
+PROD-099,Penne Rigate Whole Wheat 16oz,Pantry,West Coast DC,20.49,13.09,58,Ready,1.4,24.4,10,18.44,27.82,57.03,513.0,148.84,29.01
+PROD-099,Penne Rigate Whole Wheat 16oz,Pantry,West Coast DC,20.49,13.09,58,Ready,1.4,24.4,15,17.42,29.52,90.63,514.24,127.82,24.86
+PROD-099,Penne Rigate Whole Wheat 16oz,Pantry,West Coast DC,20.49,13.09,58,Ready,1.4,24.4,20,16.39,31.23,128.04,511.86,103.06,20.13
+PROD-099,Penne Rigate Whole Wheat 16oz,Pantry,West Coast DC,20.49,13.09,58,Ready,1.4,24.4,25,15.37,32.94,168.65,506.29,75.1,14.83
+PROD-100,Granola Honey Almond Cluster 12oz,Pantry,Pacific NW DC,18.49,12.09,33,At Risk,1.4,24.1,0,18.49,24.1,0.0,445.61,154.24,34.61
+PROD-100,Granola Honey Almond Cluster 12oz,Pantry,Pacific NW DC,18.49,12.09,33,At Risk,1.4,24.1,10,16.64,27.47,50.82,457.1,124.99,27.34
+PROD-100,Granola Honey Almond Cluster 12oz,Pantry,Pacific NW DC,18.49,12.09,33,At Risk,1.4,24.1,15,15.72,29.16,80.77,458.4,105.85,23.09
+PROD-100,Granola Honey Almond Cluster 12oz,Pantry,Pacific NW DC,18.49,12.09,33,At Risk,1.4,24.1,20,14.79,30.85,114.14,456.27,83.29,18.26
+PROD-100,Granola Honey Almond Cluster 12oz,Pantry,Pacific NW DC,18.49,12.09,33,At Risk,1.4,24.1,25,13.87,32.54,150.33,451.33,57.92,12.83

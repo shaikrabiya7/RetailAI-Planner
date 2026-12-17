@@ -1,0 +1,120 @@
+{
+  "model_type": "XGBoost Regressor (v3.4.1)",
+  "evaluation": {
+    "train_samples": 3168,
+    "test_samples": 792,
+    "best_iteration": 48,
+    "mae": 20.97,
+    "rmse": 24.73,
+    "r2": 0.3248,
+    "wape_pct": 22.31,
+    "accuracy_pct": 77.69
+  },
+  "feature_importances": [
+    {
+      "feature": "region_Northeast",
+      "importance_pct": 33.99
+    },
+    {
+      "feature": "quarter",
+      "importance_pct": 13.41
+    },
+    {
+      "feature": "month",
+      "importance_pct": 6.98
+    },
+    {
+      "feature": "category_Pantry",
+      "importance_pct": 5.78
+    },
+    {
+      "feature": "region_Pacific NW",
+      "importance_pct": 4.94
+    },
+    {
+      "feature": "sku_avg_monthly_units",
+      "importance_pct": 3.16
+    },
+    {
+      "feature": "category_Bakery",
+      "importance_pct": 2.89
+    },
+    {
+      "feature": "category_Beverages",
+      "importance_pct": 2.74
+    },
+    {
+      "feature": "region_code",
+      "importance_pct": 2.7
+    },
+    {
+      "feature": "category_Dairy & Chilled",
+      "importance_pct": 2.52
+    }
+  ],
+  "category_evaluation": [
+    {
+      "category": "Beverages",
+      "test_records": 146,
+      "actual_units": 15874,
+      "predicted_units": 15974,
+      "mae": 23.14,
+      "accuracy_pct": 78.72
+    },
+    {
+      "category": "Pantry",
+      "test_records": 179,
+      "actual_units": 15720,
+      "predicted_units": 15234,
+      "mae": 19.9,
+      "accuracy_pct": 77.35
+    },
+    {
+      "category": "Snacks",
+      "test_records": 150,
+      "actual_units": 14941,
+      "predicted_units": 15271,
+      "mae": 22.29,
+      "accuracy_pct": 77.62
+    },
+    {
+      "category": "Bakery",
+      "test_records": 164,
+      "actual_units": 14004,
+      "predicted_units": 14331,
+      "mae": 20.77,
+      "accuracy_pct": 75.67
+    },
+    {
+      "category": "Dairy & Chilled",
+      "test_records": 153,
+      "actual_units": 13914,
+      "predicted_units": 13402,
+      "mae": 19.07,
+      "accuracy_pct": 79.03
+    }
+  ],
+  "cleaning_report": {
+    "raw_regional_rows": 3960,
+    "cleaned_rows": 3960,
+    "unique_products": 100,
+    "regions": [
+      "Midwest",
+      "Northeast",
+      "Pacific NW",
+      "South",
+      "West Coast"
+    ],
+    "categories": [
+      "Bakery",
+      "Beverages",
+      "Dairy & Chilled",
+      "Pantry",
+      "Snacks"
+    ],
+    "transactions_rows": 10000,
+    "campaigns_linked": 24
+  },
+  "model_file": "C:\\Users\\DELL\\Desktop\\tcs-ai-hack\\RetailAI-Planner\\ai-engine\\models\\demand_xgboost.ubj",
+  "meta_file": "C:\\Users\\DELL\\Desktop\\tcs-ai-hack\\RetailAI-Planner\\ai-engine\\models\\demand_xgboost_meta.joblib"
+}
